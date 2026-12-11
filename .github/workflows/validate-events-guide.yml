@@ -1,0 +1,36 @@
+name: Validate events guide
+on:
+  push:
+    branches: [codex/events-guide]
+    paths: [patacona-events-update.tgz]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.actor == 'antoniolulee'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Apply and verify guide update
+        env:
+          PAGES_BASE: /patacona-guests
+        run: |
+          echo '744d2a4d1847922a2d56f601c4dc5d5642f380eef0fa82f9761dc5d774ca9aa2  patacona-events-update.tgz' | sha256sum --check
+          tar -xzf patacona-events-update.tgz
+          npm ci
+          npm run build
+          npm run verify
+      - name: Save verified source to the feature branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm patacona-events-update.tgz
+          git add src
+          git commit -m 'Build the featured events and their visitor guides'
+          git push origin HEAD:refs/heads/codex/events-guide
