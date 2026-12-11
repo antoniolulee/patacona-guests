@@ -9,13 +9,12 @@ import markets from '../../data/markets.json';
 import museums from '../../data/museums.json';
 import activities from '../../data/activities.json';
 import faq from '../../data/faq.json';
-import events from '../../data/events.html?raw';
 import transport from '../../data/transport.html?raw';
 import plans from '../../data/plans.html?raw';
 import { guideRoute, sections } from '../../data/navigation.js';
 
 export function getStaticPaths() {
-  const dedicatedPages = ['restaurantes', 'barrios'];
+  const dedicatedPages = ['restaurantes', 'barrios', 'eventos'];
   return sections.filter(item => !dedicatedPages.includes(item.slug)).map(item => ({
     params: { section: item.slug },
     props: { item },
@@ -31,7 +30,6 @@ const entryList = directories[item.slug as keyof typeof directories];
     <PageHeading {...item} eyebrow="València guide" />
     {entryList && <Directory entries={entryList} />}
     {item.slug === 'actividades' && <section class="reading-card mt-7" aria-labelledby="plans"><h2 class="section-title" id="plans">Walks and day plans</h2><RichText html={plans} /></section>}
-    {item.slug === 'eventos' && <RichText html={events} class="reading-card" />}
     {item.slug === 'transporte' && <RichText html={transport} class="reading-card" />}
     {item.slug === 'preguntas-frecuentes' && (
       <div class="max-w-3xl space-y-3">

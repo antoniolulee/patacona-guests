@@ -1,4 +1,39 @@
 {
+  "event-fallas": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fallas_de_Valencia%2C_Valencia%2C_Espa%C3%B1a_-_panoramio.jpg/960px-Fallas_de_Valencia%2C_Valencia%2C_Espa%C3%B1a_-_panoramio.jpg",
+    "alt": "A large falla monument in Plaça de l’Ajuntament, València",
+    "author": "cesar.ruiz",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fallas_de_Valencia%2C_Valencia%2C_Espa%C3%B1a_-_panoramio.jpg"
+  },
+  "event-marathon": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Maraton-valencia.jpg",
+    "alt": "Runners at the Valencia Marathon in an earlier edition",
+    "author": "Andpallui",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maraton-valencia.jpg"
+  },
+  "event-half": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Half_Marathon%2C_Valencia.jpg/960px-Half_Marathon%2C_Valencia.jpg",
+    "alt": "Half-marathon runners in València",
+    "author": "ChiralJon",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Half_Marathon%2C_Valencia.jpg"
+  },
+  "event-moto": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Marc_M%C3%A1rquez%2C_Fabio_Quartararo_and_Jack_Miller_2019_Valencia.jpeg/960px-Marc_M%C3%A1rquez%2C_Fabio_Quartararo_and_Jack_Miller_2019_Valencia.jpeg",
+    "alt": "MotoGP riders racing at the 2019 Valencia Grand Prix",
+    "author": "Box Repsol (Jaime Olivares)",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez%2C_Fabio_Quartararo_and_Jack_Miller_2019_Valencia.jpeg"
+  },
+  "event-easter": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/SSM17_Procesion_Santo_Entierro_IMG_2075.jpg/960px-SSM17_Procesion_Santo_Entierro_IMG_2075.jpg",
+    "alt": "A Good Friday procession in El Cabanyal in 2017",
+    "author": "Rafa Esteve",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SSM17_Procesion_Santo_Entierro_IMG_2075.jpg"
+  },
   "patacona": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Paseo_playa_de_la_Patacona.jpg/960px-Paseo_playa_de_la_Patacona.jpg",
     "alt": "The seafront promenade at La Patacona",

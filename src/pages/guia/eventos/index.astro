@@ -1,0 +1,79 @@
+---
+import Site from '../../../layouts/Site.astro';
+import PageHeading from '../../../components/PageHeading.astro';
+import GuidePhoto from '../../../components/GuidePhoto.astro';
+import Link from '../../../components/Link.astro';
+import RichText from '../../../components/RichText.astro';
+import { guideRoute } from '../../../data/navigation.js';
+import { majorEvents, localEvents, calendarExtras } from '../../../data/guide-events.js';
+import agendas from '../../../data/events.html?raw';
+
+const [featured, ...otherEvents] = majorEvents;
+const eventRoute = slug => guideRoute(`eventos/${slug}/`);
+const description = 'Plan a visit around València’s biggest events, or see what’s happening close to La Patacona.';
+---
+<Site title="What’s on" description={description} current="eventos">
+  <div class="shell">
+    <PageHeading title="What’s on" description={description} eyebrow="València guide" icon="calendar" />
+    <nav aria-label="On this page" class="mb-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+      <Link href="#major-events" class="text-link">Major events</Link>
+      <Link href="#nearby-events" class="text-link">Near La Patacona</Link>
+      <Link href="#calendar" class="text-link">Seasonal calendar</Link>
+      <Link href="#stay-dates" class="text-link">Live listings</Link>
+    </nav>
+
+    <section aria-labelledby="major-events" class="mb-10">
+      <h2 id="major-events" class="section-title mb-4">Major events</h2>
+      <article class="card mb-4 sm:grid sm:grid-cols-2 sm:items-center sm:gap-6">
+        <GuidePhoto photo={featured.photo} wide />
+        <div class="space-y-3">
+          <p class="kicker">{featured.date} · {featured.location}</p>
+          <h3 class="section-title">{featured.title}</h3>
+          <p class="text-soft">{featured.summary}</p>
+          <Link class="text-link inline-block" href={eventRoute(featured.slug)}>Plan your Fallas visit ↗</Link>
+        </div>
+      </article>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {otherEvents.map(event => (
+          <article class="card">
+            <GuidePhoto photo={event.photo} />
+            <p class="kicker">{event.date}</p>
+            <h3 class="font-display text-xl">
+              <Link class="text-link" href={eventRoute(event.slug)}>{event.title}</Link>
+            </h3>
+            <p class="text-sm text-soft">{event.location}</p>
+            <p class="text-sm leading-relaxed">{event.summary}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="nearby-events" class="mb-10">
+      <h2 id="nearby-events" class="section-title mb-4">Near La Patacona</h2>
+      <div class="grid gap-4 sm:grid-cols-3">
+        {localEvents.map(([title, date, summary, url]) => (
+          <article class="card">
+            <p class="kicker">{date}</p>
+            <h3 class="font-display text-xl">{title}</h3>
+            <p class="text-sm leading-relaxed">{summary}</p>
+            <Link href={url} class="text-link mt-auto text-sm">Local programme <span class="sr-only">for {title}</span>↗</Link>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="calendar" class="reading-card mb-8">
+      <h2 id="calendar" class="section-title">More dates for your calendar</h2>
+      <dl class="divide-y divide-line">
+        {calendarExtras.map(([month, title, note, url]) => (
+          <div class="grid gap-1 py-3 sm:grid-cols-[9rem_1fr] sm:gap-4">
+            <dt class="font-semibold">{month}</dt>
+            <dd class="text-sm"><Link href={url} class="text-link">{title}</Link><p class="text-soft">{note}</p></dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <RichText html={agendas} class="reading-card" />
+  </div>
+</Site>
