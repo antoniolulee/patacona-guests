@@ -34,6 +34,19 @@ jobs:
           PAGES_BASE: /patacona-guests
         run: |
           tar --exclude=.github -xzf patacona-import.tgz
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path('src/pages/guia/restaurantes.astro')
+          source = path.read_text()
+          page, marker, script = source.partition('<script>')
+          assert marker and script.count('</script>') == 1
+          for annotation in ('<HTMLElement>', '<HTMLSelectElement>', '<HTMLInputElement>'):
+              script = script.replace(annotation, '')
+          script = script.replace('(value: string) =>', 'value =>')
+          script = script.replace('      if (!zone || !kind || !query || !results) return;\n', '')
+          path.write_text(page + '<script is:inline>' + script)
+          PY
           npm install
           npm run build
           npm run verify
