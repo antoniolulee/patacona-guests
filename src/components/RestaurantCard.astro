@@ -2,12 +2,14 @@
 import Link from './Link.astro';
 import Icon from './Icon.astro';
 import RichText from './RichText.astro';
+import GuidePhoto from './GuidePhoto.astro';
 import neighbourhoods from '../data/neighbourhoods.json';
 
 const { place } = Astro.props;
 const zone = neighbourhoods.find(item => item.slug === place.zone);
 ---
 <article class="card" data-restaurant data-zone={place.zone} data-kind={place.kind}>
+  {place.photo && <GuidePhoto photo={place.photo} />}
   <p class="kicker text-xs">{zone?.name} · {place.kind}</p>
   <h3 class="font-display text-2xl leading-tight">{place.name}</h3>
   <RichText html={place.description} class="text-sm" />

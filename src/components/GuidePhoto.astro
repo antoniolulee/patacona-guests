@@ -1,0 +1,21 @@
+---
+import Link from './Link.astro';
+import photos from '../data/guide-photos.json';
+
+const { photo, wide = false } = Astro.props;
+const image = photos[photo as keyof typeof photos];
+---
+{image && (
+  <figure>
+    <img
+      src={image.src}
+      alt={image.alt}
+      loading={wide ? 'eager' : 'lazy'}
+      decoding="async"
+      class:list={['w-full rounded-xl object-cover', wide ? 'aspect-video max-h-96' : 'aspect-[4/3]']}
+    />
+    <figcaption class="mt-1 text-xs text-soft">
+      <Link href={image.source}>{image.author} · {image.license}</Link>
+    </figcaption>
+  </figure>
+)}

@@ -1,10 +1,12 @@
 ---
 import RichText from './RichText.astro';
+import GuidePhoto from './GuidePhoto.astro';
 const { entries } = Astro.props;
 ---
 <div class="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
-  {entries.map(({ name, content }: { name: string; content: string }) => (
+  {entries.map(({ name, content, photo }: { name: string; content: string; photo?: string }) => (
     <article class="card">
+      {photo && <GuidePhoto photo={photo} />}
       <h2 class="font-display text-2xl leading-tight">{name}</h2>
       <RichText html={content} class="text-sm" />
     </article>

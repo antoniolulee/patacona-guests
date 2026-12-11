@@ -1,0 +1,100 @@
+{
+  "patacona": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Paseo_playa_de_la_Patacona.jpg/960px-Paseo_playa_de_la_Patacona.jpg",
+    "alt": "The seafront promenade at La Patacona",
+    "author": "Laayudante",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paseo_playa_de_la_Patacona.jpg"
+  },
+  "malva": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Valencia._Playa_de_la_Malvarrosa.JPG/960px-Valencia._Playa_de_la_Malvarrosa.JPG",
+    "alt": "The sandy beach and waterfront at La Malva-rosa",
+    "author": "Enrique Íñiguez Rodríguez (Qoan)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valencia._Playa_de_la_Malvarrosa.JPG"
+  },
+  "arenas": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Platja_del_Cabanyal_o_de_les_Arenes.JPG/960px-Platja_del_Cabanyal_o_de_les_Arenes.JPG",
+    "alt": "Las Arenas beach in El Cabanyal",
+    "author": "Joanbanjo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Platja_del_Cabanyal_o_de_les_Arenes.JPG"
+  },
+  "saler": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/El_Saler_beach.jpg/960px-El_Saler_beach.jpg",
+    "alt": "The coast at El Saler beach",
+    "author": "Ron Oliver",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Saler_beach.jpg"
+  },
+  "devesa": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Playa_de_la_Devesa.jpg/960px-Playa_de_la_Devesa.jpg",
+    "alt": "The beach and Mediterranean at La Devesa",
+    "author": "Hakilon",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Playa_de_la_Devesa.jpg"
+  },
+  "cabanyal": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mercat_del_Cabanyal.JPG/960px-Mercat_del_Cabanyal.JPG",
+    "alt": "The exterior of Mercat del Cabanyal",
+    "author": "Joanbanjo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercat_del_Cabanyal.JPG"
+  },
+  "marina": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Veles_e_Vents.jpg",
+    "alt": "The Veles e Vents building on the marina waterfront",
+    "author": "Otter",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Veles_e_Vents.jpg"
+  },
+  "russafa": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mercat_de_Russafa.JPG/960px-Mercat_de_Russafa.JPG",
+    "alt": "The exterior of Mercat de Russafa",
+    "author": "Joanbanjo",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercat_de_Russafa.JPG"
+  },
+  "mercat-central": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Exterior_mercado_Valencia_01.JPG/960px-Exterior_mercado_Valencia_01.JPG",
+    "alt": "The main entrance and tiled façade of Mercat Central",
+    "author": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_mercado_Valencia_01.JPG"
+  },
+  "ciutat": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Torres_de_quart.jpg/500px-Torres_de_quart.jpg",
+    "alt": "Torres de Quart seen from the old town",
+    "author": "Jimfbleak",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Torres_de_quart.jpg"
+  },
+  "eixample": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mercat-de-Col%C3%B3n_Valencia.jpg/960px-Mercat-de-Col%C3%B3n_Valencia.jpg",
+    "alt": "The brick and mosaic façade of Mercat de Colón",
+    "author": "acediscovery",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercat-de-Col%C3%B3n_Valencia.jpg"
+  },
+  "palmar": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Carrer_de_l%27Albufera_del_Palmar%2C_Pa%C3%ADs_Valenci%C3%A0.JPG/960px-Carrer_de_l%27Albufera_del_Palmar%2C_Pa%C3%ADs_Valenci%C3%A0.JPG",
+    "alt": "A canal in El Palmar beside a row of houses",
+    "author": "Joanbanjo",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrer_de_l'Albufera_del_Palmar%2C_Pa%C3%ADs_Valenci%C3%A0.JPG"
+  },
+  "montana": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bodega_Casa_Monta%C3%B1a_3.jpg/960px-Bodega_Casa_Monta%C3%B1a_3.jpg",
+    "alt": "Bodega Casa Montaña in El Cabanyal",
+    "author": "Heidi Donat (StellarD)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodega_Casa_Monta%C3%B1a_3.jpg"
+  },
+  "santa": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Horchateria_de_Santa_Catalina_.jpg/500px-Horchateria_de_Santa_Catalina_.jpg",
+    "alt": "Horchatería Santa Catalina in the old town",
+    "author": "Migmoug",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horchateria_de_Santa_Catalina_.jpg"
+  }
+}
