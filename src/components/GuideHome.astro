@@ -1,0 +1,25 @@
+---
+import Site from '../layouts/Site.astro';
+import Hero from './Hero.astro';
+import Icon from './Icon.astro';
+import Link from './Link.astro';
+import { guideRoute, sections } from '../data/navigation.js';
+---
+<Site title="València guide" description="Antonio’s local guide to La Patacona and València.">
+  <Hero />
+  <section class="shell mt-12 sm:mt-16" aria-labelledby="topics">
+    <h2 class="section-title mb-5" id="topics">Explore the guide</h2>
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {sections.map(item => (
+        <Link href={guideRoute(item.slug + '/')} class="topic-card">
+          <span class={`topic-icon tint-${item.tint}`}><Icon name={item.icon} /></span>
+          <span class="min-w-0 grow">
+            <span class="block font-display text-xl leading-tight">{item.title}</span>
+            <span class="mt-1 block text-sm leading-snug text-soft">{item.description}</span>
+          </span>
+          <Icon name="external" class="size-4 shrink-0" />
+        </Link>
+      ))}
+    </div>
+  </section>
+</Site>

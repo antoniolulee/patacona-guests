@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "patacona",
+    "name": "La Patacona",
+    "description": "Beachfront breakfasts, a promenade walk and rice by the sea.",
+    "content": "<p>Best for a relaxed first morning: beachfront breakfast, promenade and a rice lunch. Continue south to El Cabanyal.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+de+la+Patacona%2C+Alboraia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Platja+de+la+Patacona%2C+Alboraia\">Map</a><a href=\"https://www.valencia.es/es/-/playa-la-malvarrosa\">Visitor information</a></p>"
+  },
+  {
+    "slug": "malva-rosa",
+    "name": "La Malva-rosa",
+    "description": "A wide stretch of sand and a promenade south of La Patacona.",
+    "content": "<p>Best for a relaxed first morning: beachfront breakfast, promenade and a rice lunch. Continue south to El Cabanyal.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+de+la+Patacona%2C+Alboraia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Platja+de+la+Patacona%2C+Alboraia\">Map</a><a href=\"https://www.valencia.es/es/-/playa-la-malvarrosa\">Visitor information</a></p>"
+  },
+  {
+    "slug": "el-cabanyal",
+    "name": "El Cabanyal",
+    "description": "Start at the market, look for tiled façades around Carrer de la Reina, then try vermouth or tapas. Finish near the beach or at La Fábrica de Hielo.",
+    "content": "<p>Start at the market, look for tiled façades around Carrer de la Reina, then try vermouth or tapas. Finish near the beach or at La Fábrica de Hielo.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+del+Cabanyal%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+del+Cabanyal%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-mercado-municipal-cabanyal\">Visitor information</a></p>"
+  },
+  {
+    "slug": "la-marina",
+    "name": "La Marina",
+    "description": "Go for the former America’s Cup waterfront, the Veles e Vents building, outdoor terraces and boat trips. Best combined with Las Arenas or El Cabanyal.",
+    "content": "<p>Go for the former America’s Cup waterfront, the Veles e Vents building, outdoor terraces and boat trips. Best combined with Las Arenas or El Cabanyal.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Veles+e+Vents%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Veles+e+Vents%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.comunitatvalenciana.com/es/valencia/valencia/nautica/la-marina-de-valencia\">Visitor information</a></p>"
+  },
+  {
+    "slug": "ruzafa",
+    "name": "Russafa / Ruzafa",
+    "description": "Go for coffee, the market, independent shops and an evening meal. Explore the streets around Cuba, Sueca and the market square.",
+    "content": "<p>Go for coffee, the market, independent shops and an evening meal. Explore the streets around Cuba, Sueca and the market square.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+de+Russafa%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+de+Russafa%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-mercado-municipal-russafa\">Visitor information</a></p>"
+  },
+  {
+    "slug": "ciutat-vella",
+    "name": "Ciutat Vella & El Carmen",
+    "description": "Walk from Torres de Quart by Carrer de Cavallers to the cathedral and Plaça de la Mare de Déu. Add Sant Nicolau, Torres de Serrans and the squares of El Carmen if time allows.",
+    "content": "<p>Walk from Torres de Quart by Carrer de Cavallers to the cathedral and Plaça de la Mare de Déu. Add Sant Nicolau, Torres de Serrans and the squares of El Carmen if time allows.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Torres+de+Quart%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Torres+de+Quart%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/cas/la-ciudad/museos\">Visitor information</a></p>"
+  },
+  {
+    "slug": "eixample-canovas",
+    "name": "L’Eixample & Cánovas",
+    "description": "Combine Mercado de Colón and the Jorge Juan shopping streets with horchata or a meal in Cánovas. From Plaça de l’Ajuntament, you can pass Estació del Nord and the bullring on the way.",
+    "content": "<p>Combine Mercado de Colón and the Jorge Juan shopping streets with horchata or a meal in Cánovas. From Plaça de l’Ajuntament, you can pass Estació del Nord and the bullring on the way.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+de+Col%C3%B3n%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+de+Col%C3%B3n%2C+Val%C3%A8ncia\">Map</a><a href=\"https://mercadocolon.es/\">Visitor information</a></p>"
+  },
+  {
+    "slug": "el-palmar",
+    "name": "El Palmar",
+    "description": "Rice, boat rides and sunset in L’Albufera.",
+    "content": "<p>Pair a rice lunch in El Palmar with a boat ride on the lagoon. Reserve lunch ahead and check how you’ll get back to La Patacona.</p>"
+  },
+  {
+    "slug": "otras-zonas",
+    "name": "Other areas",
+    "description": "Places to eat beyond the main neighbourhoods in this guide.",
+    "content": ""
+  }
+]

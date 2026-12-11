@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-sans: "Avenir Next", Avenir, system-ui, sans-serif;
+  --color-paper: #faf8f2;
+  --color-sand: #f0e5d3;
+  --color-peach: #f5e1d4;
+  --color-blue: #deebec;
+  --color-ink: #203839;
+  --color-soft: #506464;
+  --color-sea: #245c5d;
+  --color-line: #e6ddd0;
+}
+
+@layer base {
+  html { scroll-padding-top: 1.5rem; }
+  body { @apply bg-paper text-ink antialiased; }
+  [hidden] { display: none !important; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-sea; }
+  ::selection { @apply bg-blue text-ink; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[79rem] px-4 sm:px-7 lg:px-11; }
+  .skip { @apply sr-only focus:not-sr-only focus:absolute focus:z-10 focus:bg-paper focus:p-3; }
+  .brand { @apply flex items-center gap-2.5 font-display text-xl leading-none; }
+  .brand small { @apply mt-1 block font-sans text-[.62rem] font-semibold tracking-[.15em] text-soft; }
+  .brand-icon { @apply grid size-9 place-items-center rounded-full bg-blue text-sea; }
+  .nav-link { @apply inline-flex min-h-11 items-center gap-1 py-1 underline-offset-4 hover:underline aria-[current=page]:underline; }
+  .hero { @apply grid items-center gap-6 pt-7 sm:pt-12 md:grid-cols-[1fr_1.18fr] md:gap-9 lg:gap-14 lg:pt-14; }
+  .hero-copy { @apply space-y-4 sm:space-y-5; }
+  .hero h1 { @apply font-display text-[clamp(3.35rem,7.3vw,7.25rem)] leading-[.93] tracking-[-.055em]; }
+  .hero h1 em { @apply font-normal text-sea; }
+  .hero-image { @apply relative isolate min-w-0 overflow-hidden rounded-[1.4rem] bg-blue lg:rounded-[2rem]; }
+  .hero-image img { @apply aspect-[1.47] h-auto w-full object-cover object-[50%_57%] md:aspect-[1.22] lg:aspect-[1.42]; }
+  .photo-credit { @apply absolute bottom-2.5 right-2.5 rounded-full bg-paper/95 px-2.5 py-1.5 text-[.67rem] text-ink; }
+  .photo-credit a { @apply underline underline-offset-2; }
+  .kicker { @apply inline-flex items-center gap-2 text-xs font-bold tracking-[.14em] text-sea uppercase; }
+  .button { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-4 py-2.5 text-sm font-bold; }
+  .button-primary { @apply bg-sea text-white hover:bg-ink; }
+  .button-secondary { @apply border border-sea/30 hover:bg-blue; }
+  .topic-card { @apply flex min-h-24 items-center gap-3 rounded-2xl border border-line bg-white/70 p-4 hover:border-sea/45 hover:bg-white; }
+  .topic-icon { @apply grid size-11 shrink-0 place-items-center rounded-full text-sea; }
+  .tint-sand { @apply bg-sand; }
+  .tint-blue { @apply bg-blue; }
+  .tint-peach { @apply bg-peach; }
+  .page-heading { @apply space-y-3 py-8 sm:py-12; }
+  .page-heading h1 { @apply font-display text-[clamp(2.6rem,6.6vw,5.4rem)] leading-[.98] tracking-[-.04em]; }
+  .section-title { @apply font-display text-[clamp(1.65rem,3.8vw,2.4rem)] leading-tight tracking-[-.028em]; }
+  .card { @apply flex min-w-0 flex-col gap-2.5 rounded-2xl border border-line bg-white/70 p-5; }
+  .reading-card { @apply max-w-4xl rounded-2xl border border-line bg-white/70 p-5 sm:p-7; }
+  .reading-card > .section-title { @apply mb-3; }
+  .text-link, .rich a { @apply font-semibold text-sea underline decoration-sea/50 underline-offset-4 [overflow-wrap:anywhere] hover:decoration-sea; }
+  .rich { @apply space-y-3 leading-relaxed text-soft; }
+  .rich + .rich, .rich article + article { @apply mt-5; }
+  .rich h2, .rich h3, .rich h4 { @apply mt-5 mb-2 font-display leading-tight text-ink; }
+  .rich h2, .rich h3 { @apply text-2xl; }
+  .rich h4 { @apply text-xl; }
+  .rich ul, .rich ol { @apply space-y-2 pl-5; }
+  .rich ul { @apply list-disc; }
+  .rich ol { @apply list-decimal; }
+  .rich strong { @apply text-ink; }
+  .rich .actions, .rich .plan-nav { @apply my-2 flex flex-wrap gap-x-4 gap-y-1; }
+  .rich details, .faq { @apply rounded-xl border border-line bg-white/60 px-4; }
+  .rich summary, .faq summary { @apply cursor-pointer py-3 font-semibold text-ink; }
+  .rich details > :last-child, .faq .rich { @apply pb-4; }
+  .facts { @apply divide-y divide-line; }
+  .facts > div { @apply grid gap-x-3 py-2.5 sm:grid-cols-[9rem_minmax(0,1fr)]; }
+  .facts dt { @apply font-semibold; }
+  .facts dd { @apply text-soft; }
+  .filter-panel { @apply mb-5 grid gap-3 rounded-2xl border border-line bg-blue/45 p-4 sm:grid-cols-3; }
+  .filter-panel label { @apply grid min-w-0 gap-1.5 text-sm font-semibold; }
+  .filter-panel input, .filter-panel select { @apply min-h-11 w-full min-w-0 rounded-lg border border-sea/25 bg-white px-3 text-base font-normal; }
+}

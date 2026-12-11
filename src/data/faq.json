@@ -1,0 +1,42 @@
+[
+  {
+    "id": "groceries",
+    "question": "Where can I buy groceries?",
+    "answer": "<p>The minimarket in the same building sells everyday essentials, including period products, baby supplies, beach items and beach towels.</p>\n<p>For a bigger shop, Consum La Malva-rosa is at Calle Mendizábal, 39, around 12 minutes away on foot.</p>\n<p><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+46120+Alboraia%2C+Valencia&amp;destination=Consum%2C+Calle+Mendiz%C3%A1bal+39%2C+46011+Val%C3%A8ncia&amp;travelmode=walking\">Open the walking route</a> · <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Consum%2C+Calle+Mendiz%C3%A1bal+39%2C+46011+Val%C3%A8ncia\">Find Consum on Google Maps</a> · <a href=\"https://www.consum.es/supermercados/valencia-malvarosa/\">Check store hours</a></p>"
+  },
+  {
+    "id": "airport-taxi",
+    "question": "Can you arrange an airport taxi?",
+    "answer": "<p>I can arrange a licensed taxi to pick you up at Valencia Airport or take you from the apartment to the airport at the end of your stay. Message me on Airbnb at least 24 hours in advance.</p>\n<p>Airport pickup costs €37. The driver will wait in the public Arrivals area after baggage reclaim with a sign showing your name and take you straight to the apartment. For a return trip to the airport, ask me to confirm the fare.</p>\n<p>If you need a child car seat, tell me your child’s height so I can request a suitable seat. I’ll let you know once the taxi and any requested seat are confirmed.</p>"
+  },
+  {
+    "id": "children",
+    "question": "What can I request for my children?",
+    "answer": "<p>A cot, high chair and baby bath are available free of charge. Message me on Airbnb before you arrive and tell me what you need so I can have it ready.</p>"
+  },
+  {
+    "id": "pharmacy",
+    "question": "Where is the nearest pharmacy?",
+    "answer": "<p><strong>Farmacia La Patacona</strong> is next door, at <strong>Avenida Mare Nostrum, 5</strong>, Alboraia. Call <a href=\"tel:+34686613387\">+34 686 613 387</a> or check the <a href=\"https://farmaciapatacona.com/\">pharmacy website</a> for opening information. <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Farmacia+La+Patacona+Avenida+Mare+Nostrum+5+Alboraia\">Open in Google Maps</a>.</p>"
+  },
+  {
+    "id": "bike-rental",
+    "question": "Where can I rent a bicycle?",
+    "answer": "<p><strong>Patacona Blue Rentals</strong> rents bikes at <strong>Avenida Mare Nostrum, 15</strong>, a short walk from the apartment building. Check availability and book with <a href=\"https://www.pataconabluerentals.com/es/pagina/alquiler-de-bicicletas\">Patacona Blue Rentals</a>. Please keep bikes outside the apartment building.</p>"
+  },
+  {
+    "id": "bonobus",
+    "question": "Where can I buy an EMT Bonobús?",
+    "answer": "<p>The <strong>Bonobús</strong> is a 10-trip pass for EMT city buses. Ask for it at a participating tobacconist (<em>estanco</em>), newsstand or EMT customer service office. Use the <a href=\"https://www.valencia.es/es/-/emt-valencia\">official EMT app</a> to find nearby sales points and top up a compatible pass. <a href=\"https://www.valencia.es/es/-/infociudad-plantilla-puntos-venta-emt_t4\">EMT ticket and sales information</a>.</p>"
+  },
+  {
+    "id": "ride-apps",
+    "question": "Can I use Uber or Cabify?",
+    "answer": "<p><a href=\"https://www.uber.com/global/es-es/r/cities/valencia-es-vc-es/\">Uber</a> and <a href=\"https://help.cabify.com/hc/es/articles/360021468459-Requisitos-para-conducir-con-Cabify-en-Espa%C3%B1a\">Cabify</a> operate in València. Enter the exact pickup address to see which cars are available and get an estimated fare. For a pre-booked airport transfer or a child car seat, see <a href=\"#airport-taxi\">Can you arrange an airport taxi?</a>.</p>"
+  },
+  {
+    "id": "urgent-care",
+    "question": "Where can I get urgent medical care?",
+    "answer": "<p><strong>For a medical emergency, call <a href=\"tel:112\">112</a>.</strong></p>\n<p><strong>Hospital Quirónsalud València</strong> is a nearby private option with 24-hour adult and paediatric emergency care. <strong>Avenida de Blasco Ibáñez, 14</strong>, València. Emergency department: <a href=\"tel:+34963391143\">+34 963 391 143</a>. <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Urgencias+Hospital+Quir%C3%B3nsalud+Valencia%2C+Avenida+de+Blasco+Ib%C3%A1%C3%B1ez+14%2C+Val%C3%A8ncia\">Open in Google Maps</a> · <a href=\"https://www.quironsalud.com/valencia/es/servicios-medicos/urgencias\">Hospital information</a>.</p>\n<p><strong>Vithas Valencia 9 de Octubre</strong> also has 24-hour adult and paediatric emergency care. <strong>Calle Valle de la Ballestera, 59</strong>, València. The emergency entrance is on <strong>Calle Tamarindes</strong>. Call <a href=\"tel:+34963179100\">+34 963 179 100</a>. <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Urgencias+Hospital+Vithas+Valencia+9+de+Octubre%2C+Calle+Tamarindes%2C+Val%C3%A8ncia\">Open in Google Maps</a> · <a href=\"https://vithas.es/centro/vithas-hospital-valencia-9-de-octubre/\">Hospital information</a>.</p>\n<p>For private or travel insurance, check coverage and whether your insurer needs to authorise care if the situation allows.</p>"
+  }
+]

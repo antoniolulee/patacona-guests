@@ -1,0 +1,12 @@
+---
+import { guideRoute } from '../data/navigation.js';
+
+const { html, class: className = '' } = Astro.props;
+// These fragments are maintained in src/data and rendered at build time.
+const linkedHtml = html.replace(/<a href="([^"]+)"/g, (_, href) => {
+  const resolved = href.startsWith('@/') ? guideRoute(href.slice(2)) : href;
+  const newTab = !/^(?:#|tel:|mailto:)/i.test(resolved);
+  return `<a href="${resolved}"${newTab ? ' target="_blank" rel="noopener noreferrer"' : ''}`;
+});
+---
+<div class:list={['rich', className]} set:html={linkedHtml} />

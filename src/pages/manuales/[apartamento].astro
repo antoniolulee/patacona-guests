@@ -1,0 +1,59 @@
+---
+import Site from '../../layouts/Site.astro';
+import PageHeading from '../../components/PageHeading.astro';
+import RichText from '../../components/RichText.astro';
+import Icon from '../../components/Icon.astro';
+import Link from '../../components/Link.astro';
+import { guideRoute, sections } from '../../data/navigation.js';
+import { manuals } from '../../data/manuals.js';
+
+export function getStaticPaths() {
+  return manuals.map(manual => ({ params: { apartamento: `patacona-${manual.door}` }, props: { manual } }));
+}
+
+const { manual } = Astro.props;
+const title = `Patacona ${manual.door}`;
+const resources = sections.filter(item => ['eventos', 'transporte', 'preguntas-frecuentes'].includes(item.slug));
+const map = 'https://www.google.com/maps/search/?api=1&query=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Valencia';
+---
+<Site {title} description={`Guest manual for door ${manual.door} in La Patacona.`} manual>
+  <div class="shell">
+    <PageHeading {title} description={`Welcome to La Patacona. This guest manual is for door ${manual.door}.`} eyebrow="Guest manual" icon="door" />
+    <div class="grid items-start gap-6 lg:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)]">
+      <div class="space-y-4">
+        <section class="reading-card" aria-labelledby="quick-info">
+          <h2 class="section-title" id="quick-info">At a glance</h2>
+          <dl class="facts">
+            <div><dt>Address</dt><dd>Avenida Mare Nostrum, 7, 46120 Alboraia (València). <Link class="text-link" href={map}>Open map ↗</Link></dd></div>
+            <div><dt>Apartment</dt><dd>Door {manual.door}</dd></div>
+            {manual.checkIn && <div><dt>Check-in</dt><dd>{manual.checkIn}</dd></div>}
+            {manual.checkOut && <div><dt>Check-out</dt><dd>{manual.checkOut}</dd></div>}
+            <div><dt>Questions or access</dt><dd>Message Antonio through your Airbnb reservation.</dd></div>
+            <div><dt>Emergency services</dt><dd>Call <Link class="text-link" href="tel:112">112</Link>.</dd></div>
+          </dl>
+        </section>
+        {manual.sections.map(section => (
+          <section class="reading-card" id={section.id} aria-labelledby={section.id + '-title'}>
+            <h2 id={section.id + '-title'} class="section-title">{section.title}</h2>
+            <RichText html={section.html} />
+          </section>
+        ))}
+      </div>
+      <aside class="space-y-4">
+        <nav class="reading-card" aria-label="In this manual">
+          <h2 class="font-display text-xl">In this manual</h2>
+          <ul class="mt-2">
+            {manual.sections.map(section => <li><Link class="nav-link" href={'#' + section.id}>{section.title}</Link></li>)}
+          </ul>
+        </nav>
+        <div class="reading-card">
+          <h2 class="font-display text-xl">Explore La Patacona &amp; València</h2>
+          <Link href={guideRoute()} class="button button-primary mt-3">Open the local guide <Icon name="external" class="size-4" /></Link>
+          <ul class="mt-2">
+            {resources.map(item => <li><Link class="nav-link" href={guideRoute(item.slug + '/')}>{item.title} ↗</Link></li>)}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</Site>

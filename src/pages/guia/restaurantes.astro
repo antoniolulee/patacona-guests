@@ -1,0 +1,77 @@
+---
+import Site from '../../layouts/Site.astro';
+import PageHeading from '../../components/PageHeading.astro';
+import RestaurantCard from '../../components/RestaurantCard.astro';
+import RichText from '../../components/RichText.astro';
+import { guideRoute } from '../../data/navigation.js';
+import neighbourhoods from '../../data/neighbourhoods.json';
+import restaurants from '../../data/restaurants.json';
+import foodTips from '../../data/food-tips.html?raw';
+
+const kinds = [...new Set(restaurants.map(place => place.kind))].sort();
+---
+<Site title="Eat & drink" description="Find restaurants, cafés, bars and more across València." current="restaurantes">
+  <div class="shell">
+    <PageHeading title="Eat & drink" description="Find somewhere for a beachfront breakfast, a rice lunch or an evening drink in València." eyebrow="Food guide" icon="food" />
+    <div id="filters" class="filter-panel" hidden>
+      <label>Neighbourhood
+        <select id="zone">
+          <option value="">All neighbourhoods</option>
+          {neighbourhoods.map(zone => <option value={zone.slug}>{zone.name}</option>)}
+        </select>
+      </label>
+      <label>Type of place
+        <select id="kind">
+          <option value="">All types</option>
+          {kinds.map(kind => <option value={kind}>{kind}</option>)}
+        </select>
+      </label>
+      <label>Search
+        <input id="query" type="search" placeholder="Name, dish or area" />
+      </label>
+    </div>
+    <noscript><p class="mb-5 text-soft">Browse every listing below or go to <a class="text-link" href={guideRoute('barrios/')} target="_blank" rel="noopener noreferrer">neighbourhoods</a> to see listings by area.</p></noscript>
+    <h2 class="sr-only">Restaurants and cafés</h2>
+    <p class="mb-4 text-sm text-soft" role="status" id="results">{restaurants.length} places</p>
+    <div id="restaurants" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{restaurants.map(place => <RestaurantCard place={place} />)}</div>
+    <section class="reading-card mt-10" aria-label="Local food tips"><RichText html={foodTips} /></section>
+  </div>
+</Site>
+
+<script is:inline>
+  const panel = document.querySelector('#filters');
+  const zone = document.querySelector('#zone');
+  const kind = document.querySelector('#kind');
+  const query = document.querySelector('#query');
+  const results = document.querySelector('#results');
+
+  const directory = document.querySelector('#restaurants');
+
+  if (panel && zone && kind && query && results && directory) {
+    const normalize = value => value.toLocaleLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+    const cards = [...directory.children].map(card => ({
+      card,
+      text: normalize(card.textContent + ' ' + card.dataset.zone),
+    }));
+    const params = new URLSearchParams(location.search);
+    const requestedZone = params.get('zona');
+    if ([...zone.options].some(option => option.value === requestedZone)) zone.value = requestedZone ?? '';
+
+    function update() {
+      const term = normalize(query.value.trim());
+      let visible = 0;
+      for (const { card, text } of cards) {
+        const matches = (!zone.value || card.dataset.zone === zone.value)
+          && (!kind.value || card.dataset.kind === kind.value)
+          && text.includes(term);
+        card.hidden = !matches;
+        if (matches) visible++;
+      }
+      results.textContent = visible === 0 ? 'No places match these filters.' : `${visible} ${visible === 1 ? 'place' : 'places'}`;
+    }
+
+    panel.addEventListener('input', update);
+    update();
+    panel.hidden = false;
+  }
+</script>

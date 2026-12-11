@@ -1,0 +1,12 @@
+---
+import Site from '../layouts/Site.astro';
+import PageHeading from '../components/PageHeading.astro';
+import Link from '../components/Link.astro';
+import { guideRoute } from '../data/navigation.js';
+---
+<Site title="Page not found" description="Return to the València guide.">
+  <div class="shell">
+    <PageHeading title="Page not found" description="The link may have changed." />
+    <Link href={guideRoute()} class="button button-primary">Open the València guide ↗</Link>
+  </div>
+</Site>

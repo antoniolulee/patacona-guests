@@ -1,0 +1,5 @@
+---
+const { href, ...attrs } = Astro.props;
+const newTab = !/^(?:#|tel:|mailto:)/i.test(href);
+---
+<a {...attrs} href={href} target={newTab ? '_blank' : undefined} rel={newTab ? 'noopener noreferrer' : undefined}><slot /></a>
