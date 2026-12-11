@@ -45,6 +45,8 @@ jobs:
               script = script.replace(annotation, '')
           script = script.replace('(value: string) =>', 'value =>')
           script = script.replace('      if (!zone || !kind || !query || !results) return;\n', '')
+          script = script.replace("  if (panel && zone && kind && query && results) {", "  const directory = document.querySelector('#restaurants');\n\n  if (panel && zone && kind && query && results && directory) {")
+          script = script.replace("document.querySelectorAll('[data-restaurant]')", "directory.children")
           path.write_text(page + '<script is:inline>' + script)
           PY
           npm install
