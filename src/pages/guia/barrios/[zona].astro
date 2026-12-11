@@ -4,6 +4,7 @@ import PageHeading from '../../../components/PageHeading.astro';
 import Link from '../../../components/Link.astro';
 import RichText from '../../../components/RichText.astro';
 import RestaurantCard from '../../../components/RestaurantCard.astro';
+import GuidePhoto from '../../../components/GuidePhoto.astro';
 import neighbourhoods from '../../../data/neighbourhoods.json';
 import restaurants from '../../../data/restaurants.json';
 import { guideRoute } from '../../../data/navigation.js';
@@ -18,7 +19,12 @@ const places = restaurants.filter(place => place.zone === zone.slug);
 <Site title={zone.name} description={zone.description} current="barrios">
   <div class="shell">
     <PageHeading title={zone.name} description={zone.description} eyebrow="Neighbourhood guide" icon="map" />
-    {zone.content && <RichText html={zone.content} class="reading-card mb-8" />}
+    {zone.content && (
+      <div class="reading-card mb-8 grid gap-5">
+        {zone.photo && <GuidePhoto photo={zone.photo} wide />}
+        <RichText html={zone.content} />
+      </div>
+    )}
     <section aria-labelledby="eat">
       <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
         <h2 id="eat" class="section-title">Eat &amp; drink nearby</h2>

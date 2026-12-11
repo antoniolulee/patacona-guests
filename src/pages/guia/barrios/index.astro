@@ -3,21 +3,24 @@ import Site from '../../../layouts/Site.astro';
 import Link from '../../../components/Link.astro';
 import Icon from '../../../components/Icon.astro';
 import PageHeading from '../../../components/PageHeading.astro';
+import GuidePhoto from '../../../components/GuidePhoto.astro';
 import { guideRoute } from '../../../data/navigation.js';
 import neighbourhoods from '../../../data/neighbourhoods.json';
 ---
 <Site title="Neighbourhoods" description="Where to go in La Patacona, Russafa and beyond." current="barrios">
   <div class="shell">
     <PageHeading title="Neighbourhoods" description="Choose an area for things to see and places to eat nearby." eyebrow="Explore València" icon="map" />
-    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {neighbourhoods.map(zone => (
-        <Link href={guideRoute(`barrios/${zone.slug}/`)} class="topic-card">
-          <span class="grow">
-            <span class="block font-display text-xl">{zone.name}</span>
-            <span class="mt-1 block text-sm text-soft">{zone.description}</span>
-          </span>
-          <Icon name="external" class="size-4 shrink-0" />
-        </Link>
+        <article class="card">
+          {zone.photo && <GuidePhoto photo={zone.photo} />}
+          <h2 class="font-display text-xl">
+            <Link href={guideRoute(`barrios/${zone.slug}/`)} class="text-link inline-flex items-center gap-2">
+              {zone.name}<Icon name="external" class="size-4 shrink-0" />
+            </Link>
+          </h2>
+          <p class="text-sm text-soft">{zone.description}</p>
+        </article>
       ))}
     </div>
   </div>

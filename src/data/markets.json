@@ -1,18 +1,22 @@
 [
   {
     "name": "Mercat Central",
-    "content": "<p>Go in the morning for produce, seafood, cured meats and an esmorzaret at Central Bar. Pair it with La Llotja opposite.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+Central%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+Central%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.mercadocentralvalencia.es/Mercado/PreguntasFrecuentes\">Visitor information</a></p>"
+    "content": "<p>Go in the morning for produce, seafood, cured meats and an esmorzaret at Central Bar. Pair it with La Llotja opposite.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+Central%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+Central%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.mercadocentralvalencia.es/Mercado/PreguntasFrecuentes\">Visitor information</a></p>",
+    "photo": "mercat-central"
   },
   {
     "name": "Mercat de Colón",
-    "content": "<p>Go for the modernist architecture, a terrace or horchata at Daniel. The current offer is mainly cafés and restaurants.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+de+Col%C3%B3n%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+de+Col%C3%B3n%2C+Val%C3%A8ncia\">Map</a><a href=\"https://mercadocolon.es/\">Visitor information</a></p>"
+    "content": "<p>Go for the modernist architecture, a terrace or horchata at Daniel. The current offer is mainly cafés and restaurants.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+de+Col%C3%B3n%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+de+Col%C3%B3n%2C+Val%C3%A8ncia\">Map</a><a href=\"https://mercadocolon.es/\">Visitor information</a></p>",
+    "photo": "eixample"
   },
   {
     "name": "Mercat de Russafa",
-    "content": "<p>Pick up fruit, cheese or picnic supplies. Pair it with coffee on Carrer de Cuba. Check the city listing for any changes to market hours.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+de+Russafa%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+de+Russafa%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-mercado-municipal-russafa\">Visitor information</a></p>"
+    "content": "<p>Pick up fruit, cheese or picnic supplies. Pair it with coffee on Carrer de Cuba. Check the city listing for any changes to market hours.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+de+Russafa%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+de+Russafa%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-mercado-municipal-russafa\">Visitor information</a></p>",
+    "photo": "russafa"
   },
   {
     "name": "Mercat del Cabanyal",
-    "content": "<p>A neighbourhood market to explore for fish, seafood and produce. Continue through the tiled streets and stop for tapas.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+del+Cabanyal%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+del+Cabanyal%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-mercado-municipal-cabanyal\">Visitor information</a></p>"
+    "content": "<p>A neighbourhood market to explore for fish, seafood and produce. Continue through the tiled streets and stop for tapas.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mercat+del+Cabanyal%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mercat+del+Cabanyal%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-mercado-municipal-cabanyal\">Visitor information</a></p>",
+    "photo": "cabanyal"
   }
 ]

@@ -3,7 +3,7 @@
     "name": "La Más Bonita",
     "zone": "patacona",
     "kind": "Brunch",
-    "description": "<p>Start the day on the beachfront with coffee, breakfast or a slice of cake.</p>",
+    "description": "<p>Start the day on the beachfront with coffee, breakfast or a slice of cake.</p><p><strong>When to go or what to try.</strong> A good first stop on the seafront walk towards La Malva-rosa and the Marina.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=La+M%C3%A1s+Bonita+Patacona+Alboraia",
@@ -19,7 +19,7 @@
     "name": "Casa Navarro",
     "zone": "patacona",
     "kind": "Rice and paella",
-    "description": "<p>My beachfront pick for a rice lunch in La Patacona. Ask about rice dishes when you reserve.</p>",
+    "description": "<p>My beachfront pick for a rice lunch in La Patacona. Ask about rice dishes when you reserve.</p><p><strong>When to go or what to try.</strong> Make it the lunch stop on a morning along the promenade.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Casa+Navarro+Patacona+Alboraia",
@@ -35,7 +35,7 @@
     "name": "Casa Carmela",
     "zone": "malva-rosa",
     "kind": "Rice and paella",
-    "description": "<p>A classic stop for paella near the beach. The restaurant asks for 24 hours’ notice for Valencian and vegetable paella.</p>",
+    "description": "<p>A classic stop for paella near the beach. The restaurant asks for 24 hours’ notice for Valencian and vegetable paella.</p><p><strong>When to go or what to try.</strong> Make it the lunch stop on a walk south from La Patacona.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Casa+Carmela+Valencia",
@@ -51,7 +51,7 @@
     "name": "Casa Montaña",
     "zone": "el-cabanyal",
     "kind": "Tapas and vermouth",
-    "description": "<p>One of my favourites for traditional tapas and wine. Pair it with a walk around the old fishing quarter.</p>",
+    "description": "<p>One of my favourites for traditional tapas and wine. Pair it with a walk around the old fishing quarter.</p><p><strong>When to go or what to try.</strong> Pair it with Mercat del Cabanyal and the tiled façades of Carrer de la Reina.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Casa+Monta%C3%B1a+El+Cabanyal+Valencia",
@@ -61,13 +61,14 @@
         "href": "https://app.guiarepsol.com/es/fichas/casa-montana-9089/",
         "label": "Restaurant details"
       }
-    ]
+    ],
+    "photo": "montana"
   },
   {
     "name": "Bodega Anyora",
     "zone": "el-cabanyal",
     "kind": "Tapas and vermouth",
-    "description": "<p>Go for vermouth and a few dishes to share. A good stop after a morning exploring the neighbourhood.</p>",
+    "description": "<p>Go for vermouth and a few dishes to share. A good stop after a morning exploring the neighbourhood.</p><p><strong>When to go or what to try.</strong> Antonio suggests pairing the vermouth with seasonal plates after the market.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Bodega+Anyora+El+Cabanyal+Valencia",
@@ -83,7 +84,7 @@
     "name": "La Fábrica de Hielo",
     "zone": "el-cabanyal",
     "kind": "Drinks and music",
-    "description": "<p>A favourite for a drink by the beach. Check the programme if you want to go for a specific concert or performance.</p>",
+    "description": "<p>A favourite for a drink by the beach. Check the programme if you want to go for a specific concert or performance.</p><p><strong>When to go or what to try.</strong> Finish a walk through El Cabanyal here. Use the programme link to choose an evening with live music.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=La+F%C3%A1brica+de+Hielo+Valencia",
@@ -99,7 +100,7 @@
     "name": "Dulce de Leche Boutique",
     "zone": "ruzafa",
     "kind": "Brunch",
-    "description": "<p>A stop for coffee and pastries before a look around the market. Choose the Russafa location when checking opening hours.</p>",
+    "description": "<p>A stop for coffee and pastries before a look around the market. Choose the Russafa location when checking opening hours.</p><p><strong>When to go or what to try.</strong> Start the Russafa walk here, then visit the market and Carrer de Sueca.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Dulce+de+Leche+Boutique+Carrer+de+Cuba+Russafa+Val%C3%A8ncia",
@@ -115,7 +116,7 @@
     "name": "Masusa",
     "zone": "ruzafa",
     "kind": "Rice and paella",
-    "description": "<p>My pick for a rice lunch in Russafa. Ask what rice dishes are available and whether to order ahead.</p>",
+    "description": "<p>My pick for a rice lunch in Russafa. Ask what rice dishes are available and whether to order ahead.</p><p><strong>When to go or what to try.</strong> Make this your lunch stop after coffee, the market and a stroll along Carrer de Sueca.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Masusa+Paella+Bar+Russafa+Val%C3%A8ncia",
@@ -131,7 +132,7 @@
     "name": "Canalla Bistro",
     "zone": "ruzafa",
     "kind": "Bistro",
-    "description": "<p>Ricard Camarena’s bistro is a dinner option if you fancy dishes inspired by several cuisines.</p>",
+    "description": "<p>Ricard Camarena’s bistro is a dinner option if you fancy dishes inspired by several cuisines.</p><p><strong>When to go or what to try.</strong> Return to the neighbourhood for dinner after exploring Russafa in the morning.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Canalla+Bistro+Russafa+Val%C3%A8ncia",
@@ -147,7 +148,7 @@
     "name": "Nozomi Sushi Bar",
     "zone": "ruzafa",
     "kind": "Japanese",
-    "description": "<p>For a sushi dinner in Russafa. Check availability before setting out.</p>",
+    "description": "<p>For a sushi dinner in Russafa. Check availability before setting out.</p><p><strong>When to go or what to try.</strong> Antonio’s sushi pick for an evening in Russafa after a morning around its market.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Nozomi+Sushi+Bar+Russafa+Val%C3%A8ncia",
@@ -163,7 +164,7 @@
     "name": "Central Bar",
     "zone": "ciutat-vella",
     "kind": "Tapas and vermouth",
-    "description": "<p>Sit at the counter inside Mercat Central for tapas or a Valencian esmorzaret, a substantial mid-morning snack.</p>",
+    "description": "<p>Sit at the counter inside Mercat Central for tapas or a Valencian esmorzaret, a substantial mid-morning snack.</p><p><strong>When to go or what to try.</strong> Antonio’s picks are the chicken croquettes and cod fritters. Visit the market first, then cross to La Llotja de la Seda.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Central+Bar+Ricard+Camarena+Mercat+Central+Val%C3%A8ncia",
@@ -179,7 +180,7 @@
     "name": "Boatella Tapas",
     "zone": "ciutat-vella",
     "kind": "Tapas and vermouth",
-    "description": "<p>A tapas stop on the square outside Mercat Central. A good fit if you want to sit down after browsing the stalls.</p>",
+    "description": "<p>A tapas stop on the square outside Mercat Central. A good fit if you want to sit down after browsing the stalls.</p><p><strong>When to go or what to try.</strong> A stop for a Valencian almuerzo near the market during the old-town walk.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Boatella+Tapas+Pla%C3%A7a+del+Mercat+34+Val%C3%A8ncia",
@@ -211,7 +212,7 @@
     "name": "Café de las Horas",
     "zone": "ciutat-vella",
     "kind": "Drinks and music",
-    "description": "<p>One of my picks for an Agua de València after a walk around the cathedral and Plaça de la Mare de Déu.</p>",
+    "description": "<p>One of my picks for an Agua de València after a walk around the cathedral and Plaça de la Mare de Déu.</p><p><strong>When to go or what to try.</strong> Antonio suggests finishing the old-town walk here with an Agua de València, the local orange and cava cocktail.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+de+las+Horas+Val%C3%A8ncia",
@@ -515,7 +516,7 @@
     "name": "Racó del Túria",
     "zone": "eixample-canovas",
     "kind": "Rice and paella",
-    "description": "<p>Traditional Valencian cooking near Cánovas. Check the rice menu and book ahead if you have a specific dish in mind.</p>",
+    "description": "<p>Traditional Valencian cooking near Cánovas. Check the rice menu and book ahead if you have a specific dish in mind.</p><p><strong>When to go or what to try.</strong> Plan rice for lunch and pair it with the walk from Mercat de Colón towards Cánovas.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Rac%C3%B3+del+T%C3%BAria+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
@@ -547,7 +548,7 @@
     "name": "Horchatería Daniel",
     "zone": "eixample-canovas",
     "kind": "Horchata and sweets",
-    "description": "<p>Try horchata with fartons inside the Mercat de Colón. I like it mixed, partly slushy.</p>",
+    "description": "<p>Try horchata with fartons inside the Mercat de Colón. I like it mixed, partly slushy.</p><p><strong>When to go or what to try.</strong> Order horchata mixta and fartons after visiting Mercat de Colón.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Horchater%C3%ADa+Daniel+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
@@ -563,7 +564,7 @@
     "name": "Yuso",
     "zone": "ciutat-vella",
     "kind": "Rice and paella",
-    "description": "<p>A rice lunch or fideuà in El Carmen. Check which dishes need to be ordered ahead.</p>",
+    "description": "<p>A rice lunch or fideuà in El Carmen. Check which dishes need to be ordered ahead.</p><p><strong>When to go or what to try.</strong> Choose it for a rice lunch after exploring El Carmen.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Yuso+Ciutat+Vella+Val%C3%A8ncia",
@@ -643,7 +644,7 @@
     "name": "Horchatería Santa Catalina",
     "zone": "ciutat-vella",
     "kind": "Horchata and sweets",
-    "description": "<p>An old-town stop for horchata, fartons or hot chocolate depending on the weather.</p>",
+    "description": "<p>An old-town stop for horchata, fartons or hot chocolate depending on the weather.</p><p><strong>When to go or what to try.</strong> Try horchata mixta with fartons for a break near Plaça de la Reina.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Horchater%C3%ADa+Santa+Catalina+Ciutat+Vella+Val%C3%A8ncia",
@@ -653,13 +654,14 @@
         "href": "https://www.horchateriasantacatalina.com/",
         "label": "Menu, hours or programme"
       }
-    ]
+    ],
+    "photo": "santa"
   },
   {
     "name": "Café Sant Jaume",
     "zone": "ciutat-vella",
     "kind": "Cocktails",
-    "description": "<p>Order an Agua de València after a walk through El Carmen.</p>",
+    "description": "<p>Order an Agua de València after a walk through El Carmen.</p><p><strong>When to go or what to try.</strong> Pair an Agua de València with a stroll through the squares of El Carmen.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Sant+Jaume+Ciutat+Vella+Val%C3%A8ncia",
@@ -803,7 +805,7 @@
     "name": "Kiosco La Pérgola",
     "zone": "eixample-canovas",
     "kind": "Esmorzaret",
-    "description": "<p>A classic Alameda stop for a bocadillo before a Turia walk.</p>",
+    "description": "<p>A classic Alameda stop for a bocadillo before a Turia walk.</p><p><strong>When to go or what to try.</strong> Order a bocadillo for a traditional mid-morning almuerzo before heading down into the Turia Gardens.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Kiosco+La+P%C3%A9rgola+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
@@ -1235,7 +1237,7 @@
     "name": "L’Establiment",
     "zone": "el-palmar",
     "kind": "Rice and paella",
-    "description": "<p>My original pick for a rice lunch in El Palmar. Confirm availability directly before travelling.</p>",
+    "description": "<p>My original pick for a rice lunch in El Palmar. Confirm availability directly before travelling.</p><p><strong>When to go or what to try.</strong> Pair a rice lunch with a boat ride on the lagoon. Check that the bus you choose serves El Palmar if coming by public transport.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Establiment+El+Palmar+Val%C3%A8ncia",
@@ -1251,7 +1253,7 @@
     "name": "Restaurante Mateu",
     "zone": "el-palmar",
     "kind": "Rice and paella",
-    "description": "<p>Rice and paella in El Palmar. Book lunch around your boat trip or your planned bus home.</p>",
+    "description": "<p>Rice and paella in El Palmar. Book lunch around your boat trip or your planned bus home.</p><p><strong>When to go or what to try.</strong> One of Antonio’s picks for rice in El Palmar. Use the lagoon itinerary to plan lunch, the boat ride and the trip back.</p>",
     "links": [
       {
         "href": "https://www.google.com/maps/search/?api=1&query=Restaurante+Mateu+El+Palmar+Val%C3%A8ncia",
