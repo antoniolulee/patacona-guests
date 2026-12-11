@@ -1,0 +1,1266 @@
+[
+  {
+    "name": "La Más Bonita",
+    "zone": "patacona",
+    "kind": "Brunch",
+    "description": "<p>Start the day on the beachfront with coffee, breakfast or a slice of cake.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+M%C3%A1s+Bonita+Patacona+Alboraia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.lamasbonita.es/es/restaurantes/patacona",
+        "label": "Menu and information"
+      }
+    ]
+  },
+  {
+    "name": "Casa Navarro",
+    "zone": "patacona",
+    "kind": "Rice and paella",
+    "description": "<p>My beachfront pick for a rice lunch in La Patacona. Ask about rice dishes when you reserve.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Casa+Navarro+Patacona+Alboraia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.casa-navarro.es/casa-navarro/",
+        "label": "Restaurant information"
+      }
+    ]
+  },
+  {
+    "name": "Casa Carmela",
+    "zone": "malva-rosa",
+    "kind": "Rice and paella",
+    "description": "<p>A classic stop for paella near the beach. The restaurant asks for 24 hours’ notice for Valencian and vegetable paella.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Casa+Carmela+Valencia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.casa-carmela.com/es/reservar/",
+        "label": "Reservations"
+      }
+    ]
+  },
+  {
+    "name": "Casa Montaña",
+    "zone": "el-cabanyal",
+    "kind": "Tapas and vermouth",
+    "description": "<p>One of my favourites for traditional tapas and wine. Pair it with a walk around the old fishing quarter.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Casa+Monta%C3%B1a+El+Cabanyal+Valencia",
+        "label": "Map"
+      },
+      {
+        "href": "https://app.guiarepsol.com/es/fichas/casa-montana-9089/",
+        "label": "Restaurant details"
+      }
+    ]
+  },
+  {
+    "name": "Bodega Anyora",
+    "zone": "el-cabanyal",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Go for vermouth and a few dishes to share. A good stop after a morning exploring the neighbourhood.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bodega+Anyora+El+Cabanyal+Valencia",
+        "label": "Map"
+      },
+      {
+        "href": "https://anyora.es/",
+        "label": "Menu and reservations"
+      }
+    ]
+  },
+  {
+    "name": "La Fábrica de Hielo",
+    "zone": "el-cabanyal",
+    "kind": "Drinks and music",
+    "description": "<p>A favourite for a drink by the beach. Check the programme if you want to go for a specific concert or performance.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+F%C3%A1brica+de+Hielo+Valencia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.lafabricadehielo.net/programacion/",
+        "label": "Programme"
+      }
+    ]
+  },
+  {
+    "name": "Dulce de Leche Boutique",
+    "zone": "ruzafa",
+    "kind": "Brunch",
+    "description": "<p>A stop for coffee and pastries before a look around the market. Choose the Russafa location when checking opening hours.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Dulce+de+Leche+Boutique+Carrer+de+Cuba+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.ddlboutique.com/contacto/",
+        "label": "Locations and hours"
+      }
+    ]
+  },
+  {
+    "name": "Masusa",
+    "zone": "ruzafa",
+    "kind": "Rice and paella",
+    "description": "<p>My pick for a rice lunch in Russafa. Ask what rice dishes are available and whether to order ahead.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Masusa+Paella+Bar+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://valenciarestaurantes.com/r/masusa-paella-bar/",
+        "label": "Restaurant details"
+      }
+    ]
+  },
+  {
+    "name": "Canalla Bistro",
+    "zone": "ruzafa",
+    "kind": "Bistro",
+    "description": "<p>Ricard Camarena’s bistro is a dinner option if you fancy dishes inspired by several cuisines.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Canalla+Bistro+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.canallabistro.com/",
+        "label": "Menu and reservations"
+      }
+    ]
+  },
+  {
+    "name": "Nozomi Sushi Bar",
+    "zone": "ruzafa",
+    "kind": "Japanese",
+    "description": "<p>For a sushi dinner in Russafa. Check availability before setting out.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Nozomi+Sushi+Bar+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://guide.michelin.com/es/es/comunidad-valenciana/valencia/restaurante/nozomi-sushi-bar",
+        "label": "Restaurant details"
+      }
+    ]
+  },
+  {
+    "name": "Central Bar",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Sit at the counter inside Mercat Central for tapas or a Valencian esmorzaret, a substantial mid-morning snack.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Central+Bar+Ricard+Camarena+Mercat+Central+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://ricardcamarena.com/",
+        "label": "Restaurant information"
+      }
+    ]
+  },
+  {
+    "name": "Boatella Tapas",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A tapas stop on the square outside Mercat Central. A good fit if you want to sit down after browsing the stalls.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Boatella+Tapas+Pla%C3%A7a+del+Mercat+34+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://boatellatapas.es/contacto/",
+        "label": "Opening and contact details"
+      }
+    ]
+  },
+  {
+    "name": "La Pilareta",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A traditional bar for tapas in El Carmen. Ask whether clóchinas, local mussels, are available.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Pilareta+El+Carmen+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.rutasjaumei.com/es/comer-en-valencia/2502/bar-la-pilareta.php",
+        "label": "Restaurant details"
+      }
+    ]
+  },
+  {
+    "name": "Café de las Horas",
+    "zone": "ciutat-vella",
+    "kind": "Drinks and music",
+    "description": "<p>One of my picks for an Agua de València after a walk around the cathedral and Plaça de la Mare de Déu.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+de+las+Horas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.cafedelashoras.com/",
+        "label": "Menu and information"
+      }
+    ]
+  },
+  {
+    "name": "La Aldeana 1927",
+    "zone": "el-cabanyal",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A former neighbourhood bodega for seasonal plates and specialty coffee.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Aldeana+1927+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://aldeana.es/en/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Ca La Mar",
+    "zone": "el-cabanyal",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Go for market tapas after exploring the streets around the Cabanyal market.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Ca+La+Mar+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.guiarepsol.com/es/fichas/solete/ca-la-mar-328563/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Casa Guillermo",
+    "zone": "el-cabanyal",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A classic in my guide for anchovies and a drink near the market.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Casa+Guillermo+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://offmarketclubspain.com/sitio/casa-guillermo/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Viva Napoli",
+    "zone": "el-cabanyal",
+    "kind": "Pizza and Italian",
+    "description": "<p>Neapolitan pizza on Carrer de la Reina. An easy choice after a beach walk.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Viva+Napoli+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://bonapp.guide/restaurant/viva-napoli",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Marítima",
+    "zone": "la-marina",
+    "kind": "Rice and paella",
+    "description": "<p>Mediterranean cooking and rice dishes at Veles e Vents, overlooking the marina.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Mar%C3%ADtima+La+Marina+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://veleseventsvalencia.es/restaurante/restaurante-la-maritima/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Sucursal",
+    "zone": "la-marina",
+    "kind": "Fine dining",
+    "description": "<p>A special-occasion lunch or dinner at Veles e Vents. Check the current menu and booking details.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Sucursal+La+Marina+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://veleseventsvalencia.es/restaurantes/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Marina Beach Club",
+    "zone": "la-marina",
+    "kind": "Clubs and nightlife",
+    "description": "<p>Seafront nightlife. Check the programme, entry conditions and opening hours for your date.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Marina+Beach+Club+La+Marina+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://marinabeachclub.com/beach-club/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Blackbird",
+    "zone": "ruzafa",
+    "kind": "Brunch",
+    "description": "<p>Specialty coffee and pastries before visiting Mercat de Russafa.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Blackbird+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://remembrew.com/cafes/blackbird-valencia/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Bluebell Coffee",
+    "zone": "ruzafa",
+    "kind": "Brunch",
+    "description": "<p>A coffee and brunch stop in Russafa. Check opening information before going.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bluebell+Coffee+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.thisisyours.es/es/yours-favourite-breakfast-spots-in-barrio-ruzafa/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Vermúdez",
+    "zone": "ruzafa",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Vermouth and dishes to share. Check the current service times on the restaurant site.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Verm%C3%BAdez+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://vermudez.es/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "El Almacén",
+    "zone": "ruzafa",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Creative tapas on Carrer de Sueca.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=El+Almac%C3%A9n+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.planomato.com/es/valencia/n/almacen-tapas-nueva-cocina-rustica",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Hikari Yakitori Bar",
+    "zone": "ruzafa",
+    "kind": "Japanese",
+    "description": "<p>Japanese grilled skewers near the market. Check the seating and booking policy before going.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Hikari+Yakitori+Bar+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.guiarepsol.com/es/fichas/solete/hikari-yakitori-bar-326644/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Tora Taberna Japonesa",
+    "zone": "ruzafa",
+    "kind": "Japanese",
+    "description": "<p>An informal Japanese option on Pere III el Gran.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Tora+Taberna+Japonesa+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://pueblito.es/valencia/restaurante-japones-tora-taberna-japonesa?lang=en",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Casa Viva",
+    "zone": "ruzafa",
+    "kind": "Vegetarian and vegan",
+    "description": "<p>A plant-forward option in Russafa. Check the menu for specific dietary needs.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Casa+Viva+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://lacasaviva.com/es/ubicaciones/russafa",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Copenhagen",
+    "zone": "ruzafa",
+    "kind": "Vegetarian and vegan",
+    "description": "<p>One of the original vegetarian picks. Confirm the location and opening hours with the restaurant group.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Copenhagen+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://grupocopenhagen.com/contacto/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Malmö",
+    "zone": "ruzafa",
+    "kind": "Vegetarian and vegan",
+    "description": "<p>Check the restaurant group’s current menu and booking details for this Russafa pick.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Malm%C3%B6+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://grupocopenhagen.com/restaurante/malmo/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Play Club",
+    "zone": "ruzafa",
+    "kind": "Clubs and nightlife",
+    "description": "<p>A late-night option in Russafa. Check the programme and tickets for your date.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Play+Club+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://playclubvalencia.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Goya Gallery",
+    "zone": "eixample-canovas",
+    "kind": "Rice and paella",
+    "description": "<p>Rice dishes and traditional Mediterranean cooking. The restaurant gives advance-order instructions for some rice dishes.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Goya+Gallery+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://goyagalleryrestaurant.com/carta/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Racó del Túria",
+    "zone": "eixample-canovas",
+    "kind": "Rice and paella",
+    "description": "<p>Traditional Valencian cooking near Cánovas. Check the rice menu and book ahead if you have a specific dish in mind.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Rac%C3%B3+del+T%C3%BAria+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://racodelturia.com/reservas/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "RiFF",
+    "zone": "eixample-canovas",
+    "kind": "Fine dining",
+    "description": "<p>A special-occasion restaurant serving chef Bernd Knöller’s tasting menus. Consult the current menu and booking terms.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=RiFF+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.restaurante-riff.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Horchatería Daniel",
+    "zone": "eixample-canovas",
+    "kind": "Horchata and sweets",
+    "description": "<p>Try horchata with fartons inside the Mercat de Colón. I like it mixed, partly slushy.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Horchater%C3%ADa+Daniel+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://mercadocolon.es/comercio/horchateria-daniel/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Yuso",
+    "zone": "ciutat-vella",
+    "kind": "Rice and paella",
+    "description": "<p>A rice lunch or fideuà in El Carmen. Check which dishes need to be ordered ahead.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Yuso+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.restaurantesyuso.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Vaqueta Gastro Mercat",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A sit-down option near Mercat Central for a market-day lunch.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Vaqueta+Gastro+Mercat+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://vaquetagastromercat.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Khambú",
+    "zone": "ciutat-vella",
+    "kind": "Vegetarian and vegan",
+    "description": "<p>Vegan burgers, snacks and desserts near Torres de Quart.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Khamb%C3%BA+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://khambu.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Oslo",
+    "zone": "ciutat-vella",
+    "kind": "Vegetarian and vegan",
+    "description": "<p>A vegetarian option near Plaça del Negrito. Check opening and reservations on the venue’s site.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Oslo+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://grupocopenhagen.com/restaurante/oslo/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Al Pomodoro",
+    "zone": "ciutat-vella",
+    "kind": "Pizza and Italian",
+    "description": "<p>Italian food and pizza near the old-town sights.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Al+Pomodoro+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.pizzeriaalpomodoro.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Horchatería Santa Catalina",
+    "zone": "ciutat-vella",
+    "kind": "Horchata and sweets",
+    "description": "<p>An old-town stop for horchata, fartons or hot chocolate depending on the weather.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Horchater%C3%ADa+Santa+Catalina+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.horchateriasantacatalina.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Café Sant Jaume",
+    "zone": "ciutat-vella",
+    "kind": "Cocktails",
+    "description": "<p>Order an Agua de València after a walk through El Carmen.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Sant+Jaume+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.cafesantjaume.es/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "El Cafetín",
+    "zone": "ciutat-vella",
+    "kind": "Cocktails",
+    "description": "<p>Another stop for a drink on Plaça de Sant Jaume.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=El+Cafet%C3%ADn+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.cafetinvalencia.com/contacto",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "El Poblet",
+    "zone": "ciutat-vella",
+    "kind": "Fine dining",
+    "description": "<p>A tasting-menu option around Plaça de l’Ajuntament. Reserve ahead and check the current menu.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=El+Poblet+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.guiarepsol.com/es/fichas/el-poblet-9176/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Ricard Camarena Restaurant",
+    "zone": "otras-zonas",
+    "kind": "Fine dining",
+    "description": "<p>The tasting-menu restaurant at Bombas Gens. Book separately from Canalla Bistro or Central Bar.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Ricard+Camarena+Restaurant+Other+areas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.ricardcamarenarestaurant.com/valencia/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Taska La Reina",
+    "zone": "el-cabanyal",
+    "kind": "Rice and paella",
+    "description": "<p>Seafood and rice dishes in a modernist house on Carrer de la Reina. Check whether your rice needs pre-ordering.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Taska+La+Reina+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://restaurantecabanyal-taskalareina.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Bodega La Peseta",
+    "zone": "el-cabanyal",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A traditional taberna for a stop while exploring the old fishing quarter.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bodega+La+Peseta+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://restaurante.covermanager.com/bodega-la-peseta/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Tasqueta del Mercat",
+    "zone": "ruzafa",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Market cooking near Mercat de Russafa, handy for lunch after browsing the stalls.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Tasqueta+del+Mercat+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.opentable.es/r/la-tasqueta-del-mercat-ruzafa-valencia",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Ma Khin",
+    "zone": "eixample-canovas",
+    "kind": "Bistro",
+    "description": "<p>Asian cooking with Mediterranean produce inside Mercat de Colón.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Ma+Khin+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://makhin.es/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Palau Alameda",
+    "zone": "eixample-canovas",
+    "kind": "Clubs and nightlife",
+    "description": "<p>Check the events programme for live music, drinks or a night out near the Turia.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Palau+Alameda+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://palaualameda.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Kiosco La Pérgola",
+    "zone": "eixample-canovas",
+    "kind": "Esmorzaret",
+    "description": "<p>A classic Alameda stop for a bocadillo before a Turia walk.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Kiosco+La+P%C3%A9rgola+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.gaudaru.com/tabernas/kiosco-la-pergola/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Gallina Negra",
+    "zone": "ciutat-vella",
+    "kind": "Bistro",
+    "description": "<p>Creative cooking near Torres de Serrans. A dinner option after a walk through El Carmen.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Gallina+Negra+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://gallinanegra.com/reservas/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Tasca Ángel",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Try sardines and traditional tapas near Mercat Central.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Tasca+%C3%81ngel+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://gastralia.com/restaurante/tasca-angel-valencia/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Orxateria El Collado",
+    "zone": "ciutat-vella",
+    "kind": "Horchata and sweets",
+    "description": "<p>A traditional stop for horchata near Mercat Central and Plaça Redona.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Orxateria+El+Collado+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://gelatomaps.com/heladeria/orxateria-el-collado-valencia/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "XtraLrge Playground",
+    "zone": "otras-zonas",
+    "kind": "Clubs and nightlife",
+    "description": "<p>A nightlife option near Gran Via de les Germanies. Check the programme and tickets for your dates.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=XtraLrge+Playground+Other+areas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://xlxtralrge.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Restaurante Aduana",
+    "zone": "la-marina",
+    "kind": "Rice and paella",
+    "description": "<p>Port-area restaurant for rice and a waterfront meal. Allow time to get to the port location.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Restaurante+Aduana+La+Marina+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://restauranteaduana.es/reservas/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Fumiferro",
+    "zone": "el-cabanyal",
+    "kind": "Grill and burgers",
+    "description": "<p>A grill option for a meal in El Cabanyal after the beach.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Fumiferro+El+Cabanyal+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.fumiferro.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Cafecito",
+    "zone": "ruzafa",
+    "kind": "Brunch",
+    "description": "<p>Coffee and a light breakfast near the market.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Cafecito+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://cafecito-valencia.eatbu.com/?lang=es",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Chipirona Cocina de Mar",
+    "zone": "patacona",
+    "kind": "Rice and paella",
+    "description": "<p>The restaurant currently advertises its La Patacona location. Go for Mediterranean cooking and rice by the sea.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Chipirona+Cocina+de+Mar+Patacona+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.lachipirona.com/restaurante/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Café Berlín",
+    "zone": "ruzafa",
+    "kind": "Cocktails",
+    "description": "<p>A cocktail stop on Carrer de Cadis for an evening in Russafa.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Berl%C3%ADn+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://cafeberlinvalencia.es/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Jagger Club",
+    "zone": "eixample-canovas",
+    "kind": "Clubs and nightlife",
+    "description": "<p>Check the club’s own listings for tickets, entry details and the event for your date.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Jagger+Club+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://jagger-club.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "El Rus",
+    "zone": "ruzafa",
+    "kind": "Esmorzaret",
+    "description": "<p>A neighbourhood sandwich option from my original guide. Check current kitchen hours before planning your meal.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=El+Rus+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://elrusrestaurante.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Más Bonita Russafa",
+    "zone": "ruzafa",
+    "kind": "Brunch",
+    "description": "<p>The city branch on Carrer de Cadis, convenient after a market visit.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+M%C3%A1s+Bonita+Russafa+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://lamasbonita.es/es/restaurantes/ruzafa/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Café Madrigal",
+    "zone": "ruzafa",
+    "kind": "Vegetarian and vegan",
+    "description": "<p>Vegan café in Russafa. Check the current menu and opening hours.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+Madrigal+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.cafemadrigal.es/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Ubik Café",
+    "zone": "ruzafa",
+    "kind": "Brunch",
+    "description": "<p>A bookshop café for a longer coffee stop. Check its current hours and events.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Ubik+Caf%C3%A9+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://linktr.ee/ubik_cafe",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "La Cooperativa del Mar",
+    "zone": "ruzafa",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Try conservas, Spanish preserved seafood, with a drink.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=La+Cooperativa+del+Mar+Russafa+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://app.guiarepsol.com/es/fichas/solete/la-cooperativa-del-mar-326985/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "María Mandiles",
+    "zone": "ciutat-vella",
+    "kind": "Brunch",
+    "description": "<p>A terrace stop in El Carmen. Select the Plaça del Carme location when checking the site.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Mar%C3%ADa+Mandiles+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://mariamandiles.es/restaurantes/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Tasquita La Estrecha",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>A small tapas stop on Plaça de Lope de Vega. Check opening hours before going.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Tasquita+La+Estrecha+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.timeout.com/es/valencia/bares-y-pubs/tasquita-la-estrecha",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Refugio",
+    "zone": "ciutat-vella",
+    "kind": "Bistro",
+    "description": "<p>A dinner option on Carrer de Dalt after exploring El Carmen.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Refugio+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://refugiorestaurante.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Paraíso Travel",
+    "zone": "ciutat-vella",
+    "kind": "Bistro",
+    "description": "<p>Creative cooking in the old town. Check the current menu and reservation policy.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Para%C3%ADso+Travel+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.guiarepsol.com/es/fichas/paraiso-travel-151054/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Taberna El Olivo",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Try the terrace on Plaça de l’Arbre for tapas on a walk through El Carmen.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Taberna+El+Olivo+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://tabernaelolivo.wixsite.com/valencia/contact-us",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Blanqueries",
+    "zone": "ciutat-vella",
+    "kind": "Bistro",
+    "description": "<p>A sit-down meal near Torres de Serrans. Check the current menu before booking.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Blanqueries+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://restauranteblanqueries.com/?page_id=18",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "El Encuentro",
+    "zone": "ciutat-vella",
+    "kind": "Tapas and vermouth",
+    "description": "<p>Mediterranean plates and wine near Plaça de l’Ajuntament.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=El+Encuentro+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.restauranteelencuentro.es/reservas/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Bocado Bar",
+    "zone": "eixample-canovas",
+    "kind": "Bistro",
+    "description": "<p>A terrace option on the Alameda, handy before or after a Turia walk.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bocado+Bar+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://grupobocado.es/bocado-bar/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Gordon 10",
+    "zone": "eixample-canovas",
+    "kind": "Grill and burgers",
+    "description": "<p>Argentinian grill near Cánovas. Check the menu and reserve if you have a particular dinner time in mind.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Gordon+10+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.gordon10.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "GOIKO La Paz",
+    "zone": "ciutat-vella",
+    "kind": "Grill and burgers",
+    "description": "<p>A burger option near the main old-town sights. This link is for the branch on Calle de la Paz.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=GOIKO+La+Paz+Ciutat+Vella+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.goiko.com/es/restaurante/hamburgueseria-calle-la-paz-valencia/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Kamon",
+    "zone": "eixample-canovas",
+    "kind": "Japanese",
+    "description": "<p>Japanese fusion, an option after a visit to Mercat de Colón.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Kamon+L%E2%80%99Eixample+%2F+C%C3%A1novas+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.kamon.es/reservas",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "L’Establiment",
+    "zone": "el-palmar",
+    "kind": "Rice and paella",
+    "description": "<p>My original pick for a rice lunch in El Palmar. Confirm availability directly before travelling.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Establiment+El+Palmar+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://establiment.com/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  },
+  {
+    "name": "Restaurante Mateu",
+    "zone": "el-palmar",
+    "kind": "Rice and paella",
+    "description": "<p>Rice and paella in El Palmar. Book lunch around your boat trip or your planned bus home.</p>",
+    "links": [
+      {
+        "href": "https://www.google.com/maps/search/?api=1&query=Restaurante+Mateu+El+Palmar+Val%C3%A8ncia",
+        "label": "Map"
+      },
+      {
+        "href": "https://www.restaurantemateu.es/",
+        "label": "Menu, hours or programme"
+      }
+    ]
+  }
+]

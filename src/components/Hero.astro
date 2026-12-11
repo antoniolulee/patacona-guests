@@ -1,0 +1,22 @@
+---
+import Link from './Link.astro';
+import Icon from './Icon.astro';
+import { guideRoute } from '../data/navigation.js';
+
+const beachPhoto = 'https://upload.wikimedia.org/wikipedia/commons/6/6d/Panor%C3%A1mica_la_Patacona_Alboraya_1.jpg';
+---
+<section class="hero shell">
+  <div class="hero-copy">
+    <p class="kicker"><Icon name="wave" class="size-5" /> Alboraia · València</p>
+    <h1>La Patacona<br/> <em>&amp; València</em></h1>
+    <p class="max-w-[35ch] text-base leading-relaxed text-soft sm:text-lg">Antonio’s favourite places for a coffee by the sea, a rice lunch or a day exploring València.</p>
+    <div class="flex flex-wrap items-center gap-3 pt-1">
+      <Link href={guideRoute('restaurantes/')} class="button button-primary">Find somewhere to eat <Icon name="arrow" class="size-4" /></Link>
+      <Link href={guideRoute('barrios/')} class="button button-secondary">Explore the city</Link>
+    </div>
+  </div>
+  <figure class="hero-image">
+    <img src={beachPhoto} alt="La Patacona beachfront and promenade in Alboraia" width="3235" height="2234" fetchpriority="high" />
+    <figcaption class="photo-credit"><Link href="https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_la_Patacona_Alboraya_1.jpg">JaGa9480</Link> · <Link href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</Link></figcaption>
+  </figure>
+</section>

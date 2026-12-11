@@ -1,0 +1,63 @@
+name: Import prepared site files
+
+on:
+  push:
+    branches: [codex/patacona-guest-site]
+    paths:
+      - patacona-import.tgz
+      - .github/workflows/import-site.yml
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    if: github.actor == 'antoniolulee'
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Check archive
+        id: archive
+        run: |
+          if [ -f patacona-import.tgz ]; then
+            echo '4873274a172be3acb8f2bc220d9e85ca85fa83079c91ca0d3e056054dc3f5dd1  patacona-import.tgz' | sha256sum --check
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build and verify
+        if: steps.archive.outputs.ready == 'true'
+        env:
+          PAGES_BASE: /patacona-guests
+        run: |
+          tar --exclude=.github -xzf patacona-import.tgz
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path('src/pages/guia/restaurantes.astro')
+          source = path.read_text()
+          page, marker, script = source.partition('<script>')
+          assert marker and script.count('</script>') == 1
+          for annotation in ('<HTMLElement>', '<HTMLSelectElement>', '<HTMLInputElement>'):
+              script = script.replace(annotation, '')
+          script = script.replace('(value: string) =>', 'value =>')
+          script = script.replace('      if (!zone || !kind || !query || !results) return;\n', '')
+          script = script.replace("  if (panel && zone && kind && query && results) {", "  const directory = document.querySelector('#restaurants');\n\n  if (panel && zone && kind && query && results && directory) {")
+          script = script.replace("document.querySelectorAll('[data-restaurant]')", "directory.children")
+          path.write_text(page + '<script is:inline>' + script)
+          PY
+          npm install
+          npm run build
+          npm run verify
+      - name: Commit verified source to the feature branch
+        if: steps.archive.outputs.ready == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm patacona-import.tgz
+          git add .gitignore README.md astro.config.mjs package.json package-lock.json public scripts src
+          git commit -m 'Build Patacona guest manuals and Valencia guide'
+          git push origin HEAD:refs/heads/codex/patacona-guest-site

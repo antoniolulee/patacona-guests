@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Centre del Carme",
+    "content": "<p>Contemporary exhibitions and quiet cloisters in a former convent. Check the current programme. Allow about an hour.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Centre+del+Carme+Cultura+Contempor%C3%A0nia%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Centre+del+Carme+Cultura+Contempor%C3%A0nia%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.consorcimuseus.gva.es/museus-i-sales/\">Visitor information</a></p>"
+  },
+  {
+    "name": "National Ceramics Museum",
+    "content": "<p>Visit for the palace, its decorated entrance and Valencian ceramics. Allow one to two hours.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Museo+Nacional+de+Cer%C3%A1mica+Gonz%C3%A1lez+Mart%C3%AD%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Museo+Nacional+de+Cer%C3%A1mica+Gonz%C3%A1lez+Mart%C3%AD%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.cultura.gob.es/mnceramica/gl/visita-museo/informacion-general.html\">Visitor information</a></p>"
+  },
+  {
+    "name": "Silk Museum",
+    "content": "<p>The silk guild’s historic building is a good introduction to Valencian weaving. Pair it with La Llotja. Allow about an hour.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Museo+de+la+Seda%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Museo+de+la+Seda%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/cas/la-ciudad/museos\">Visitor information</a></p>"
+  },
+  {
+    "name": "IVAM",
+    "content": "<p>Modern and contemporary art. Check which exhibitions are on. Allow one to two hours.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=IVAM+Centre+Julio+Gonz%C3%A1lez%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=IVAM+Centre+Julio+Gonz%C3%A1lez%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/cas/la-ciudad/museos\">Visitor information</a></p>"
+  },
+  {
+    "name": "Museu de Belles Arts",
+    "content": "<p>Go for Valencian painting and sculpture. Combine it with a Turia walk. Allow one to two hours.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Museu+de+Belles+Arts+de+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Museu+de+Belles+Arts+de+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/cas/la-ciudad/museos\">Visitor information</a></p>"
+  },
+  {
+    "name": "MuVIM",
+    "content": "<p>Design, visual culture and changing exhibitions. Check the programme before you go. Allow about an hour.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=MuVIM%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=MuVIM%2C+Val%C3%A8ncia\">Map</a><a href=\"https://cultural.valencia.es/es/museu/muvim/\">Visitor information</a></p>"
+  },
+  {
+    "name": "La Llotja de la Seda",
+    "content": "<p>The former silk exchange is opposite Mercat Central. See the columned trading hall and courtyard. Allow 30 to 60 minutes.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Llotja+de+la+Seda%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Llotja+de+la+Seda%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-la-lonja-y-consulado-del-mar\">Visitor information</a></p>"
+  }
+]

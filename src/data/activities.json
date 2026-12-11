@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Cook a Valencian paella",
+    "content": "<p>Book a cooking class at Mi Paella en el Huerto. Use the meeting point in your booking confirmation for the actual journey.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Mi+Paella+en+el+Huerto%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Mi+Paella+en+el+Huerto%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.mipaellaenelhuerto.com/?lang=en\">Visitor information</a></p>"
+  },
+  {
+    "name": "A boat trip from La Marina",
+    "content": "<p>Pair a walk around the old America’s Cup harbour with a catamaran trip. Confirm availability, weather conditions and the operator’s boarding point.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Veles+e+Vents%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Veles+e+Vents%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.comunitatvalenciana.com/en/experiences/excursion-on-catamaran-with-bath-and-paella-from-valencia\">Visitor information</a></p>"
+  },
+  {
+    "name": "Cycle the Jardín del Turia",
+    "content": "<p>Start at Parc de Capçalera and follow the former riverbed past the Palau de la Música and Gulliver towards the City of Arts and Sciences. Break it into shorter sections with children.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Parc+de+Cap%C3%A7alera%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Parc+de+Cap%C3%A7alera%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-instalaciones-jard%C3%ADn-del-turia-parque-gulliver-tram-xii-\">Visitor information</a></p>"
+  },
+  {
+    "name": "Racó de l’Olla and El Palmar",
+    "content": "<p>For a nature-focused half day, combine the interpretation centre or a nature walk with lunch and a boat ride in El Palmar. Check access conditions for the visitor centre.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Centre+d%E2%80%99Interpretaci%C3%B3+Rac%C3%B3+de+l%E2%80%99Olla%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Centre+d%E2%80%99Interpretaci%C3%B3+Rac%C3%B3+de+l%E2%80%99Olla%2C+Val%C3%A8ncia\">Map</a><a href=\"https://blog.visitvalencia.com/en/la-albufera-a-naturally-perfect-getaway\">Visitor information</a></p>"
+  },
+  {
+    "name": "Flamenco in El Cabanyal",
+    "content": "<p>The original guide highlighted live music in El Cabanyal. If you specifically want flamenco, check the current shows at Palosanto near the market and book your chosen session.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Palosanto+Tablao%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Palosanto+Tablao%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.palosantotablao.es/\">Visitor information</a></p>"
+  }
+]

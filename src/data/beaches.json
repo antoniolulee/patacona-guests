@@ -1,0 +1,22 @@
+[
+  {
+    "name": "La Patacona",
+    "content": "<p>The easiest beach from the apartment. Good for a family morning, a promenade walk or rice by the sea. Walk from the building and choose a signed access to the sand.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Playa+de+la+Patacona%2C+Alboraia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Playa+de+la+Patacona%2C+Alboraia\">Map</a><a href=\"https://www.comunitatvalenciana.com/es/inspirate/playa-la-patacona\">Visitor information</a></p>"
+  },
+  {
+    "name": "La Malva-rosa",
+    "content": "<p>A wide urban beach with a promenade. Walk south from La Patacona. Check the municipal page for seasonal facilities and accessible services.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+de+la+Malva-rosa%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Platja+de+la+Malva-rosa%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/playa-la-malvarrosa\">Visitor information</a></p>"
+  },
+  {
+    "name": "Las Arenas / El Cabanyal",
+    "content": "<p>Combine a beach visit with a meal or a walk through El Cabanyal and the Marina. Follow the promenade south past La Malva-rosa.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+del+Cabanyal%2C+Val%C3%A8ncia&amp;travelmode=walking\">Walk from La Patacona</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Platja+del+Cabanyal%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/infociudad-playa-del-cabanyal\">Visitor information</a></p>"
+  },
+  {
+    "name": "El Saler",
+    "content": "<p>Choose it for dunes, pine woods and a change of scene. Plan the outward and return legs before you set off and check the facilities if travelling with children.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+del+Saler%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+del+Saler%2C+Val%C3%A8ncia&amp;travelmode=driving\">Driving route</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Platja+del+Saler%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/playa-el-saler\">Visitor information</a></p>"
+  },
+  {
+    "name": "La Devesa",
+    "content": "<p>A natural beach in L’Albufera with fewer urban services. Naturism is practised in the area. Bring water and follow signed paths through the dunes.</p>\n<p class=\"actions\"><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+de+la+Devesa%2C+Val%C3%A8ncia&amp;travelmode=transit\">Public transport from La Patacona</a><a href=\"https://www.google.com/maps/dir/?api=1&amp;origin=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Val%C3%A8ncia&amp;destination=Platja+de+la+Devesa%2C+Val%C3%A8ncia&amp;travelmode=driving\">Driving route</a><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Platja+de+la+Devesa%2C+Val%C3%A8ncia\">Map</a><a href=\"https://www.valencia.es/es/-/playa-de-la-devesa\">Visitor information</a></p>"
+  }
+]

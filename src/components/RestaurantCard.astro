@@ -1,0 +1,19 @@
+---
+import Link from './Link.astro';
+import Icon from './Icon.astro';
+import RichText from './RichText.astro';
+import neighbourhoods from '../data/neighbourhoods.json';
+
+const { place } = Astro.props;
+const zone = neighbourhoods.find(item => item.slug === place.zone);
+---
+<article class="card" data-restaurant data-zone={place.zone} data-kind={place.kind}>
+  <p class="kicker text-xs">{zone?.name} · {place.kind}</p>
+  <h3 class="font-display text-2xl leading-tight">{place.name}</h3>
+  <RichText html={place.description} class="text-sm" />
+  <div class="mt-auto flex flex-wrap gap-x-4 gap-y-3 pt-2">
+    {place.links.map(({ href, label }: { href: string; label: string }) => (
+      <Link href={href} class="inline-flex items-center gap-1 text-sm font-semibold underline decoration-sea/40 underline-offset-4" aria-label={`${label} for ${place.name}`}>{label}<Icon name="external" class="size-3" /></Link>
+    ))}
+  </div>
+</article>
