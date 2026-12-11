@@ -30,7 +30,7 @@ const description = 'Plan a visit around València’s biggest events, or see wh
           <p class="kicker">{featured.date} · {featured.location}</p>
           <h3 class="section-title">{featured.title}</h3>
           <p class="text-soft">{featured.summary}</p>
-          <Link class="text-link inline-block" href={eventRoute(featured.slug)}>Plan your Fallas visit ↗</Link>
+          <Link class="button button-primary" href={eventRoute(featured.slug)}>Open Fallas guide ↗</Link>
         </div>
       </article>
       <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -38,11 +38,12 @@ const description = 'Plan a visit around València’s biggest events, or see wh
           <article class="card">
             <GuidePhoto photo={event.photo} />
             <p class="kicker">{event.date}</p>
-            <h3 class="font-display text-xl">
-              <Link class="text-link" href={eventRoute(event.slug)}>{event.title}</Link>
-            </h3>
+            <h3 class="font-display text-xl">{event.title}</h3>
             <p class="text-sm text-soft">{event.location}</p>
             <p class="text-sm leading-relaxed">{event.summary}</p>
+            <Link class="button button-secondary mt-auto self-start" href={eventRoute(event.slug)}>
+              Open guide <span class="sr-only">for {event.title}</span>↗
+            </Link>
           </article>
         ))}
       </div>
