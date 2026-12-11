@@ -1,0 +1,45 @@
+---
+import Site from '../../../layouts/Site.astro';
+import PageHeading from '../../../components/PageHeading.astro';
+import GuidePhoto from '../../../components/GuidePhoto.astro';
+import Link from '../../../components/Link.astro';
+import { guideRoute } from '../../../data/navigation.js';
+import { majorEvents } from '../../../data/guide-events.js';
+
+export function getStaticPaths() {
+  return majorEvents.map(event => ({ params: { evento: event.slug }, props: { event } }));
+}
+
+const { event } = Astro.props;
+const related = majorEvents.filter(item => event.related?.includes(item.slug));
+---
+<Site title={event.title} description={event.summary} current="eventos">
+  <div class="shell">
+    <Link href={guideRoute('eventos/')} class="text-link inline-block text-sm">← All events</Link>
+    <PageHeading title={event.title} description={event.summary} eyebrow={event.location} icon="calendar" />
+    <div class="mb-7 grid gap-4 lg:grid-cols-[3fr_2fr]">
+      <GuidePhoto photo={event.photo} wide />
+      <section class="card self-start" aria-labelledby="event-dates">
+        <h2 id="event-dates" class="font-display text-2xl">{event.date}</h2>
+        <p class="text-sm text-soft">{event.dateNote}</p>
+        <ul class="space-y-2">
+          {event.links.map(([label, url]) => <li><Link href={url} class="text-link">{label} ↗</Link></li>)}
+        </ul>
+      </section>
+    </div>
+    <nav aria-label="Plan your visit" class="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+      {event.sections.map(([id, title]) => <Link href={`#${id}`} class="text-link">{title}</Link>)}
+    </nav>
+    <div class="reading-card grid gap-6">
+      {event.sections.map(([id, title, text]) => (
+        <section aria-labelledby={id}>
+          <h2 id={id} class="mb-2 font-display text-2xl">{title}</h2>
+          <p class="leading-relaxed">{text}</p>
+        </section>
+      ))}
+    </div>
+    {related.map(item => (
+      <p class="mt-5 text-sm">See also <Link href={guideRoute(`eventos/${item.slug}/`)} class="text-link">{item.title} ↗</Link></p>
+    ))}
+  </div>
+</Site>
