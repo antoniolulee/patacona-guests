@@ -19,7 +19,6 @@ const checkIn = `
 
 const essentials = `
     <p>The apartment has high-speed fibre-optic Wi-Fi.</p>
-    <p>Ask through your Airbnb reservation for the Wi-Fi network and password.</p>
     <ul>
       <li><strong>Kitchen.</strong> Oven, ceramic hob, microwave, fridge-freezer, washing machine, espresso machine, kettle, toaster, cookware and tableware. You’ll find some basics such as salt and sugar.</li>
       <li><strong>Living room and terrace.</strong> Flat-screen smart TV, sofa and a dining table with chairs. The terrace also has a table and chairs.</li>
@@ -62,8 +61,14 @@ const sections = [
   { id: 'check-out', title: 'Check-out', html: checkOut },
 ];
 
-export const manuals = ['1', '9'].map(door => ({
+const wifiByDoor = {
+  '1': { networks: ["MIWIFI_5G_HCe4"], password: "XUr4CXY3" },
+  '9': { networks: ["MIWIFI_2G_dQH6", "MIWIFI_5G_dQH6"], password: "vsbUcHFn" },
+};
+
+export const manuals = Object.entries(wifiByDoor).map(([door, wifi]) => ({
   door,
+  wifi,
   checkIn: `${checkInFrom}–${checkInUntil}`,
   checkOut: `By ${checkOutTime}`,
   sections,
