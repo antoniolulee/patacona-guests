@@ -14,7 +14,7 @@ Las rutas de esta tabla son relativas a la raíz del proyecto. En GitHub Pages c
 ## Editar el contenido
 
 - **Restaurantes y barrios.** Edita `src/data/restaurants.json` y `src/data/neighbourhoods.json`. Usa el mismo identificador de barrio en el campo `zone`. Astro genera las páginas de barrio a partir de esos datos. Un script pequeño activa los filtros del directorio. La lista completa y las páginas de barrio funcionan sin JavaScript.
-- **Manuales.** Cada puerta tiene su entrada en `src/data/manuals.js`. Los fragmentos `manual-1-*.html` contienen los apartados de Patacona 1. Completa los apartados de Patacona 9 cuando se validen con el anfitrión.
+- **Manuales.** Las plantillas de los apartados y la configuración de cada puerta están en `src/data/manuals.js`. Edita la configuración para cambiar una puerta y las plantillas para actualizar el contenido compartido.
 - **Guía compartida.** Los archivos de `src/data/` contienen las fichas, los planes, el transporte, las preguntas y los eventos. Revisa horarios, precios y fechas con los enlaces oficiales antes de compartir. En los fragmentos HTML, usa `@/ruta/` para enlazar dentro de la guía y `#id` para saltos dentro de la página.
 
 Todas las páginas incluyen `noindex,nofollow`. Se permite rastrear el HTML para que los buscadores puedan leer la etiqueta. GitHub Pages publica HTML accesible desde cualquier enlace directo. Envía los datos de acceso, las contraseñas y el contacto privado mediante Airbnb. Los saltos internos y los enlaces de teléfono conservan su comportamiento habitual. Los enlaces a otras páginas se abren en otra pestaña.
