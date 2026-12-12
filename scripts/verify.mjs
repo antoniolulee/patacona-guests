@@ -49,12 +49,15 @@ for (const [pathname, html] of pages) {
 for (const manual of [doorOne, doorNine]) {
   const html = pages.get(route(manual));
   assert(html.includes(`href="${route(guide)}"`) && html.includes(`href="${route(faq)}"`));
+  assert.match(html, /<dt>Check-in<\/dt><dd>16:00–20:00<\/dd>/, manual);
 }
-const doorNineHtml = pages.get(route(doorNine));
-for (const text of ['From 15:00', '23:00–09:00', 'on the living-room table', 'id="swimming-pool"']) {
-  assert(doorNineHtml.includes(text), `Patacona 9 is missing ${text}`);
+for (const id of ['check-in', 'wi-fi-and-essentials', 'swimming-pool', 'house-rules', 'check-out']) {
+  const section = new RegExp(`<section[^>]*\\bid="${id}"[\\s\\S]*?<\\/section>`);
+  const one = pages.get(route(doorOne)).match(section)?.[0];
+  const nine = pages.get(route(doorNine)).match(section)?.[0];
+  assert(one && nine, `Both manuals must contain ${id}`);
+  assert.equal(nine, one, `Both manuals must show identical ${id} content`);
 }
-assert.doesNotMatch(doorNineHtml, /16:00–20:00|Patacona 1|key basket/);
 const countCards = (html) => (html.match(/\bdata-restaurant\b/g) ?? []).length;
 assert.equal(countCards(pages.get(route(guide + 'restaurantes/'))), places.length);
 for (const area of neighbourhoods) {
