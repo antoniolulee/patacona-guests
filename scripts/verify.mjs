@@ -52,17 +52,24 @@ for (const manual of [doorOne, doorNine]) {
   assert(html.includes(`href="${route(guide)}"`) && html.includes(`href="${route(faq)}"`));
   assert.match(html, /<dt>Check-in<\/dt><dd>16:00–20:00<\/dd>/, manual);
 }
+const wifiDetails = /<dl[^>]*\bdata-wifi-details[^>]*>[\s\S]*?<\/dl>/;
+const arrivalDetails = /<div[^>]*\bdata-arrival-details[^>]*>[\s\S]*?<\/div>/;
+const sharedContent = html => html.replace(wifiDetails, '').replace(arrivalDetails, '');
 for (const id of ['check-in', 'wi-fi-and-essentials', 'swimming-pool', 'house-rules', 'check-out']) {
   const section = new RegExp(`<section[^>]*\\bid="${id}"[\\s\\S]*?<\\/section>`);
   const one = pages.get(route(doorOne)).match(section)?.[0];
   const nine = pages.get(route(doorNine)).match(section)?.[0];
   assert(one && nine, `Both manuals must contain ${id}`);
-  const withoutWiFi = html => html.replace(/<dl[^>]*\bdata-wifi-details[^>]*>[\s\S]*?<\/dl>/, '');
-  assert(withoutWiFi(nine) === withoutWiFi(one), `Both manuals must share ${id} content apart from Wi-Fi details`);
+  assert(sharedContent(nine) === sharedContent(one), `Both manuals must share the common ${id} content`);
 }
-for (const { door, wifi } of manuals) {
+for (const { door, arrival, wifi } of manuals) {
   const path = route(`manuales/patacona-${door}/`);
-  const details = pages.get(path).match(/<dl[^>]*\bdata-wifi-details[^>]*>[\s\S]*?<\/dl>/)?.[0];
+  const manual = pages.get(path);
+  const directions = manual.match(arrivalDetails)?.[0];
+  for (const step of [`Bloque ${arrival.block}`, `Escalera ${arrival.staircase}`, `floor ${arrival.floor}`, `Puerta ${door}`]) {
+    assert(directions?.includes(`<strong>${step}</strong>`), `Patacona ${door} is missing the arrival step: ${step}`);
+  }
+  const details = manual.match(wifiDetails)?.[0];
   for (const value of [...wifi.networks, wifi.password]) {
     assert(details?.includes(value), `Patacona ${door} is missing a Wi-Fi detail`);
     for (const [pathname, html] of pages) {
