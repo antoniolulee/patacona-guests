@@ -19,6 +19,7 @@ const checkIn = `
 
 const essentials = `
     <p>The apartment has high-speed fibre-optic Wi-Fi.</p>
+<p><strong>If the Wi-Fi isn’t working, try restarting the router.</strong> Unplug it from the power outlet, wait 30 seconds, then plug it back in. Give it a few minutes to reconnect before trying again. This usually fixes the problem. If the Wi-Fi still doesn’t work, message me through Airbnb.</p>    
     <ul>
       <li><strong>Kitchen.</strong> Oven, ceramic hob, microwave, fridge-freezer, washing machine, espresso machine, kettle, toaster, cookware and tableware. You’ll find some basics such as salt and sugar.</li>
       <li><strong>Living room and terrace.</strong> Flat-screen smart TV, sofa and a dining table with chairs. The terrace also has a table and chairs.</li>
