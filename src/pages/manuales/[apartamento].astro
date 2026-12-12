@@ -12,6 +12,7 @@ export function getStaticPaths() {
 }
 
 const { manual } = Astro.props;
+const { block, staircase, floor } = manual.arrival;
 const title = `Patacona ${manual.door}`;
 const resources = sections.filter(item => ['eventos', 'transporte', 'preguntas-frecuentes'].includes(item.slug));
 const map = 'https://www.google.com/maps/search/?api=1&query=Avenida+Mare+Nostrum+7%2C+Alboraia%2C+Valencia';
@@ -25,7 +26,7 @@ const map = 'https://www.google.com/maps/search/?api=1&query=Avenida+Mare+Nostru
           <h2 class="section-title" id="quick-info">At a glance</h2>
           <dl class="facts">
             <div><dt>Address</dt><dd>Avenida Mare Nostrum, 7, 46120 Alboraia (València). <Link class="text-link" href={map}>Open map ↗</Link></dd></div>
-            <div><dt>Apartment</dt><dd>Door {manual.door}</dd></div>
+            <div><dt>Apartment</dt><dd>Door {manual.door}. <Link class="text-link" href="#find-your-apartment">Find your apartment</Link></dd></div>
             {manual.checkIn && <div><dt>Check-in</dt><dd>{manual.checkIn}</dd></div>}
             {manual.checkOut && <div><dt>Check-out</dt><dd>{manual.checkOut}</dd></div>}
             <div><dt>Questions or access</dt><dd>Message Antonio through your Airbnb reservation.</dd></div>
@@ -35,6 +36,17 @@ const map = 'https://www.google.com/maps/search/?api=1&query=Avenida+Mare+Nostru
         {manual.sections.map(section => (
           <section class="reading-card" id={section.id} aria-labelledby={section.id + '-title'}>
             <h2 id={section.id + '-title'} class="section-title">{section.title}</h2>
+            {section.id === 'check-in' && (
+              <div id="find-your-apartment" class="mb-4" data-arrival-details>
+                <h3 class="font-display text-xl">Find your apartment</h3>
+                <ol class="mt-2 list-decimal space-y-1 pl-5">
+                  <li>At Avenida Mare Nostrum, 7, look for <strong>Bloque {block}</strong> (block {block}).</li>
+                  <li>Go to <strong>Escalera {staircase}</strong> (staircase {staircase}).</li>
+                  <li>Go up to <strong>floor {floor}</strong> (marked {floor}.º piso).</li>
+                  <li>Look for <strong>Puerta {manual.door}</strong> (door {manual.door}).</li>
+                </ol>
+              </div>
+            )}
             {section.id === 'wi-fi-and-essentials' && (
               <dl class="facts mb-4" data-wifi-details>
                 <div>

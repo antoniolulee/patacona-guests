@@ -8,7 +8,7 @@ const checkIn = `
     <p>If you’d like me to arrange an airport pickup, message me on Airbnb at least 24 hours before you arrive so I can confirm the fare and availability.</p>
     <ol>
       <li><strong>Send me your expected arrival time</strong> through Airbnb.</li>
-      <li><strong>Follow the access instructions for your reservation.</strong> I’ll confirm the block, staircase and floor through Airbnb.</li>
+      <li><strong>Follow the access instructions for your reservation.</strong> Use the apartment directions above and follow the entry instructions sent through Airbnb.</li>
       <li><strong>If you can’t get in,</strong> message me through Airbnb. Use the contact details in your reservation for urgent access issues. Please don’t ring the neighbours’ doorbells.</li>
     </ol>
     <h3>Arriving before ${checkInFrom}</h3>
@@ -61,13 +61,20 @@ const sections = [
   { id: 'check-out', title: 'Check-out', html: checkOut },
 ];
 
-const wifiByDoor = {
-  '1': { networks: ["MIWIFI_5G_HCe4"], password: "XUr4CXY3" },
-  '9': { networks: ["MIWIFI_2G_dQH6", "MIWIFI_5G_dQH6"], password: "vsbUcHFn" },
+const apartments = {
+  '1': {
+    arrival: { block: 2, staircase: 3, floor: 1 },
+    wifi: { networks: ["MIWIFI_5G_HCe4"], password: "XUr4CXY3" },
+  },
+  '9': {
+    arrival: { block: 2, staircase: 5, floor: 3 },
+    wifi: { networks: ["MIWIFI_2G_dQH6", "MIWIFI_5G_dQH6"], password: "vsbUcHFn" },
+  },
 };
 
-export const manuals = Object.entries(wifiByDoor).map(([door, wifi]) => ({
+export const manuals = Object.entries(apartments).map(([door, { arrival, wifi }]) => ({
   door,
+  arrival,
   wifi,
   checkIn: `${checkInFrom}–${checkInUntil}`,
   checkOut: `By ${checkOutTime}`,
