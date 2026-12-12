@@ -14,10 +14,10 @@ Las rutas de esta tabla son relativas a la raíz del proyecto. En GitHub Pages c
 ## Editar el contenido
 
 - **Restaurantes y barrios.** Edita `src/data/restaurants.json` y `src/data/neighbourhoods.json`. Usa el mismo identificador de barrio en el campo `zone`. Astro genera las páginas de barrio a partir de esos datos. Un script pequeño activa los filtros del directorio. La lista completa y las páginas de barrio funcionan sin JavaScript.
-- **Manuales.** Las puertas 1 y 9 comparten el contenido y los horarios definidos en `src/data/manuals.js`. Cada página muestra su número de puerta.
+- **Manuales.** Las puertas 1 y 9 comparten el contenido y los horarios de `src/data/manuals.js`. Cada página muestra su número de puerta y los datos de su propia red Wi-Fi.
 - **Guía compartida.** Los archivos de `src/data/` contienen las fichas, los planes, el transporte, las preguntas y los eventos. Revisa horarios, precios y fechas con los enlaces oficiales antes de compartir. En los fragmentos HTML, usa `@/ruta/` para enlazar dentro de la guía y `#id` para saltos dentro de la página.
 
-Todas las páginas incluyen `noindex,nofollow`. Se permite rastrear el HTML para que los buscadores puedan leer la etiqueta. GitHub Pages publica HTML accesible desde cualquier enlace directo. Envía los datos de acceso, las contraseñas y el contacto privado mediante Airbnb. Los saltos internos y los enlaces de teléfono conservan su comportamiento habitual. Los enlaces a otras páginas se abren en otra pestaña.
+Todas las páginas incluyen `noindex,nofollow`. Se permite rastrear el HTML para que los buscadores puedan leer la etiqueta. GitHub Pages publica HTML accesible desde cualquier enlace directo. Los nombres de red y las contraseñas de Wi-Fi son públicos en los manuales. Envía las instrucciones privadas de acceso al apartamento y el contacto privado mediante Airbnb. Los saltos internos y los enlaces de teléfono conservan su comportamiento habitual. Los enlaces a otras páginas se abren en otra pestaña.
 
 La foto de la portada es [Panorámica la Patacona Alboraya 1](https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_la_Patacona_Alboraya_1.jpg), de JaGa9480, con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

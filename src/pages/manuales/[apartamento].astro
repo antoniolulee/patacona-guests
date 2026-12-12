@@ -35,6 +35,15 @@ const map = 'https://www.google.com/maps/search/?api=1&query=Avenida+Mare+Nostru
         {manual.sections.map(section => (
           <section class="reading-card" id={section.id} aria-labelledby={section.id + '-title'}>
             <h2 id={section.id + '-title'} class="section-title">{section.title}</h2>
+            {section.id === 'wi-fi-and-essentials' && (
+              <dl class="facts mb-4" data-wifi-details>
+                <div>
+                  <dt>{manual.wifi.networks.length === 1 ? 'Wi-Fi network' : 'Wi-Fi networks'}</dt>
+                  <dd>{manual.wifi.networks.map(network => <code class="block break-all">{network}</code>)}</dd>
+                </div>
+                <div><dt>Wi-Fi password</dt><dd><code class="break-all">{manual.wifi.password}</code></dd></div>
+              </dl>
+            )}
             <RichText html={section.html} />
           </section>
         ))}

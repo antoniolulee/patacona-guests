@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
 import { join, relative } from 'node:path';
+import { manuals } from '../src/data/manuals.js';
 
 const base = (process.env.PAGES_BASE ?? '').replace(/\/$/, '');
 
@@ -56,7 +57,18 @@ for (const id of ['check-in', 'wi-fi-and-essentials', 'swimming-pool', 'house-ru
   const one = pages.get(route(doorOne)).match(section)?.[0];
   const nine = pages.get(route(doorNine)).match(section)?.[0];
   assert(one && nine, `Both manuals must contain ${id}`);
-  assert.equal(nine, one, `Both manuals must show identical ${id} content`);
+  const withoutWiFi = html => html.replace(/<dl[^>]*\bdata-wifi-details[^>]*>[\s\S]*?<\/dl>/, '');
+  assert(withoutWiFi(nine) === withoutWiFi(one), `Both manuals must share ${id} content apart from Wi-Fi details`);
+}
+for (const { door, wifi } of manuals) {
+  const path = route(`manuales/patacona-${door}/`);
+  const details = pages.get(path).match(/<dl[^>]*\bdata-wifi-details[^>]*>[\s\S]*?<\/dl>/)?.[0];
+  for (const value of [...wifi.networks, wifi.password]) {
+    assert(details?.includes(value), `Patacona ${door} is missing a Wi-Fi detail`);
+    for (const [pathname, html] of pages) {
+      assert(pathname === path || !html.includes(value), `Patacona ${door} Wi-Fi details appear on ${pathname}`);
+    }
+  }
 }
 const countCards = (html) => (html.match(/\bdata-restaurant\b/g) ?? []).length;
 assert.equal(countCards(pages.get(route(guide + 'restaurantes/'))), places.length);
