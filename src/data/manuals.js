@@ -43,7 +43,6 @@ const houseRules = `
       <li><strong>Turn off the air conditioning or heating before opening a window or balcony door.</strong> Close all windows and balcony doors before switching it back on. We’re close to the beach, and humid sea air can cause condensation in the unit while it’s running. Keeping it off while you air out the apartment saves energy and helps prevent moisture buildup, musty smells and mould, which can affect indoor air quality.</li>
       <li><strong>Every time you go out,</strong> switch off the lights, air conditioning or heating and any appliances you’ve been using. Remove the key from the inside lock before you close the door. Lock the door and take the keys with you.</li>
       <li><strong>Take care of the apartment and its equipment.</strong> Damage may be charged at the value of the damage. Replacing a lost apartment key costs <strong>€50</strong>.</li>
-      <li><strong>For stays longer than 28 days,</strong> water and electricity are included up to <strong>€150 per month</strong>. Guests cover any amount above that limit.</li>
     </ul>`;
 
 const checkOut = `
